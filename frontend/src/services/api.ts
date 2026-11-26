@@ -154,6 +154,8 @@ export const downloadTaskExport = async (
   const response = await api.get(
     `/experiments/tasks/${taskId}/export/${format}`,
     {
+      // 离线报告会逐张渲染静态图，允许超过普通接口的 30 秒预算。
+      timeout: 180000,
       responseType: "blob",
       params: options,
     },

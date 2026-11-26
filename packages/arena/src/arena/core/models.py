@@ -120,10 +120,11 @@ def export(
                 },
                 "trained_on": trained_on,
                 "training": {
-                    **(training or {}),
                     "code": _training_code(),
                     "torch": str(torch.__version__),
                     "gpu": torch.cuda.get_device_name() if torch.cuda.is_available() else None,
+                    # 允许远端训练、本机导出；明确提供的训练来源优先于导出环境。
+                    **(training or {}),
                 },
                 "created_at": datetime.now(timezone.utc).isoformat(),
             }

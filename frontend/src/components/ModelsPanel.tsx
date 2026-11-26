@@ -120,7 +120,10 @@ export default function ModelsPanel() {
                       : "无阵列误差"}
                   </span>
                 ) : (
-                  "未提供训练配置"
+                  (model.metadata.training as any)?.config ||
+                  (model.metadata.training as any)?.dataset_config
+                    ? "外部训练配置已记录（展开详情）"
+                    : "未提供训练配置"
                 );
               },
             },

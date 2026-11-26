@@ -50,6 +50,16 @@ export function flattenConfig(
 }
 
 
+export function uniqueWarnings(warnings: Array<Record<string, unknown>>): Array<Record<string, unknown>> {
+  const seen = new Set<string>();
+  return warnings.filter(warning => {
+    const key = JSON.stringify([warning.algorithm, warning.message]);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 export function currentTask(tasks: Task[]): Task | undefined {
   return tasks.find(t => t.status === "running") || tasks.find(t => t.status === "queued") || tasks[0];
 }

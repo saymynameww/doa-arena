@@ -26,6 +26,7 @@ import {
 import type { ChartData } from "@/types";
 import RecomputeMetrics from "./RecomputeMetrics";
 import ResultTable from "./ResultTable";
+import { uniqueWarnings } from "@/utils/experimentViews";
 
 interface ResultChartsProps {
   taskId: string;
@@ -236,7 +237,7 @@ const ResultCharts: React.FC<ResultChartsProps> = ({
             })))}/>
         </Card>
       )}
-      {(
+      {uniqueWarnings(
         (details?.metadata.warnings || []) as Array<Record<string, unknown>>
       ).map((w, i) => (
         <Alert

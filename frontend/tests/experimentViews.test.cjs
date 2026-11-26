@@ -10,6 +10,31 @@ const compiled = ts.transpileModule(source, {
 const exportsObject = {};
 vm.runInNewContext(compiled, { exports: exportsObject });
 const { compareReason, flattenConfig } = exportsObject;
+test("多图报告导出不沿用普通请求的 30 秒超时", async () => {
+  let request;
+  const apiExports = {};
+  const axiosMock = { create: () => ({get: async (url, options) => {
+    request = {url, options};
+    return {data: "download"};
+  }}) };
+  vm.runInNewContext(ts.transpileModule(fs.readFileSync("src/services/api.ts", "utf8"), {
+    compilerOptions: {module: ts.ModuleKind.CommonJS},
+  }).outputText, {exports: apiExports, require: () => ({default: axiosMock})});
+  assert.equal(await apiExports.downloadTaskExport("example", "html"), "download");
+  assert.equal(request.options.timeout, 180000);
+  assert.equal(request.options.responseType, "blob");
+});
+test("扫描点重复警告合并，保留不同算法和不同问题", () => {
+  const warnings = [
+    { algorithm: "a", message: "范围未知", point: 0 },
+    { algorithm: "a", message: "范围未知", point: 1 },
+    { algorithm: "b", message: "范围未知", point: 0 },
+    { algorithm: "a", message: "阵列不匹配", point: 0 },
+  ];
+  const visible = exportsObject.uniqueWarnings(warnings);
+  assert.equal(visible.length, 3);
+  assert.equal(visible[0], warnings[0]);
+});
 const sweep = (path = "scenario.snapshots") => ({
   type: "sweep",
   has_results: true,

@@ -33,7 +33,7 @@ class TinyModel(ModelAlgorithm):
         return [Estimate(row.detach().cpu().numpy()) for row in output]
 
 
-def export_tiny(directory):
+def export_tiny(directory, training=None):
     torch = pytest.importorskip("torch")
     # 固定参数隔离网络初始化随机性，测试只验证导出、推理生命周期。
     state = {"weight": torch.tensor([[0.01, 0], [0, 0.02]]), "bias": torch.tensor([-1.0, 1.0])}
@@ -45,6 +45,7 @@ def export_tiny(directory):
         array={"type": "ula", "params": {"M": 8, "d": 0.5}},
         input="covariance",
         output={"type": "angles"},
+        training=training,
         dataset={
             "num_samples": 10,
             "scenario": {
@@ -53,6 +54,19 @@ def export_tiny(directory):
             },
         },
     )
+
+
+def test_export_preserves_explicit_training_provenance(tmp_path):
+    """远端训练、本机导出时，不得用导出机信息覆盖实际训练来源。"""
+    recorded = {
+        "gpu": "remote-training-gpu",
+        "torch": "training-version",
+        "code": {"commit": "abc"},
+    }
+    package = export_tiny(tmp_path / "remote-training", training=recorded)
+    meta = ModelMeta.from_file(package)
+    for key, value in recorded.items():
+        assert meta.training[key] == value
 
 
 def test_model_export_import_and_inference(tmp_path):
