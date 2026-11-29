@@ -4,7 +4,7 @@ from typing import Any
 
 import numpy as np
 
-from arena_api import kit
+from arena.core.metrics.matching import match_angles
 
 from ..metrics.summary import algorithm_labels, point_metrics
 from ..runner.results import ExperimentResult
@@ -81,7 +81,11 @@ def result_details(result: ExperimentResult) -> dict[str, Any]:
                 truth = trial.truth_angles
                 row["angles"] = estimate.angles.tolist() if estimate is not None else []
                 if estimate is not None and truth is not None:
-                    pairs, _ = kit.hungarian_matching(estimate.angles, truth)
+                    pairs, _ = match_angles(
+                        estimate.angles,
+                        truth,
+                        result.config.get("metrics", {}).get("scoring_version", 1),
+                    )
                     row["max_error"] = max(
                         (abs(float(estimate.angles[a] - truth[b])) for a, b in pairs), default=None
                     )

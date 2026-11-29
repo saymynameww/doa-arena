@@ -83,6 +83,10 @@ class MetricParameters(BaseModel):
 class MetricsConfig(BaseModel):
     """数据格式 3.7 节的指标选择。"""
 
+    scoring_version: Literal[1, 2] = Field(
+        1, title="评分版本", description="1：历史 L1 配对；2：一维等数量排序配对"
+    )
+
     include: list[str] = Field(
         default_factory=lambda: ["rmse", "success_rate", "resolution", "time", "crb"]
     )
@@ -146,7 +150,7 @@ class ExperimentConfig(BaseModel):
     trials: int = Field(500, ge=1, le=1000000, description="试验次数")
     sweep: SweepConfig | None = Field(None, description="扫描配置")
 
-    metrics: MetricsConfig = Field(default_factory=MetricsConfig)
+    metrics: MetricsConfig = Field(default_factory=lambda: MetricsConfig(scoring_version=2))
 
     # 选项
     options: ExperimentOptions = Field(default_factory=lambda: ExperimentOptions.model_validate({}))

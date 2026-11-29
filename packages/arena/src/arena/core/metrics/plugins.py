@@ -4,7 +4,8 @@ from typing import Any
 
 import numpy as np
 
-from arena_api import MatchedSet, MetricValue, kit
+from arena.core.metrics.matching import match_angles
+from arena_api import MatchedSet, MetricValue
 
 from ..runner.results import ExperimentResult, SweepPointResult
 
@@ -39,7 +40,9 @@ def evaluate_metrics(
         if est is not None:
             inferred[i] = len(est.angles)
             estimates[i, : len(est.angles)] = est.angles
-            pairs, _ = kit.hungarian_matching(est.angles, angles)
+            pairs, _ = match_angles(
+                est.angles, angles, result.config.get("metrics", {}).get("scoring_version", 1)
+            )
             for ei, si in pairs:
                 matched[i, si] = est.angles[ei]
     ms = MatchedSet(

@@ -60,7 +60,12 @@ class BenchmarkSuite(BaseModel):
                 raise ValueError("场景配置不能包含 algorithms 或 name")
             if "seed" not in scenario.config and "seed" not in scenario.config.get("scenario", {}):
                 raise ValueError("场景必须显式声明 seed，保证评测可复现")
-            configs[scenario.name] = ExperimentConfig.model_validate(scenario.config)
+            configs[scenario.name] = ExperimentConfig.model_validate(
+                {
+                    **scenario.config,
+                    "metrics": scenario.config.get("metrics", {"scoring_version": 1}),
+                }
+            )
         for column in self.leaderboard:
             if column.scenario not in configs:
                 raise ValueError("排行榜引用了不存在的场景")
@@ -183,7 +188,9 @@ def create_run(
     ]
     configs = {}
     for scenario in selected:
-        scene_document = ExperimentConfig.model_validate(scenario.config).model_dump(mode="json")
+        scene_document = ExperimentConfig.model_validate(
+            {**scenario.config, "metrics": scenario.config.get("metrics", {"scoring_version": 1})}
+        ).model_dump(mode="json")
         config = ExperimentConfig.model_validate(
             {**scene_document, "name": f"{suite_id}/{scenario.name}", "algorithms": choices}
         )
@@ -326,9 +333,12 @@ def leaderboard(
                         (directory / "config.json").read_text(encoding="utf-8")
                     ).model_dump(mode="json")
                     scenario = next(s for s in suite.scenarios if s.name == spec.scenario)
-                    expected = ExperimentConfig.model_validate(scenario.config).model_dump(
-                        mode="json"
-                    )
+                    expected = ExperimentConfig.model_validate(
+                        {
+                            **scenario.config,
+                            "metrics": scenario.config.get("metrics", {"scoring_version": 1}),
+                        }
+                    ).model_dump(mode="json")
                     if any(
                         actual[key] != expected[key]
                         for key in ("scenario", "type", "trials", "sweep", "options", "metrics")

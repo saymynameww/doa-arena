@@ -52,7 +52,14 @@ def point_metrics(result: ExperimentResult, point: SweepPointResult, label: str)
     estimates = [trial.estimates.get(label, Estimate.from_angles([])) for trial in trials]
     rmse_options = result.config.get("metrics", {}).get("params", {}).get("rmse", {})
     metrics: dict[str, Any] = dict(
-        compute_metrics(estimates, fallback, threshold_deg=threshold, truths=truths, **rmse_options)
+        compute_metrics(
+            estimates,
+            fallback,
+            threshold_deg=threshold,
+            truths=truths,
+            scoring_version=result.config.get("metrics", {}).get("scoring_version", 1),
+            **rmse_options,
+        )
     )
     durations = [trial.times_ms[label] for trial in trials if label in trial.times_ms]
     metrics["avg_time_ms"] = float(np.mean(durations)) if durations else np.nan

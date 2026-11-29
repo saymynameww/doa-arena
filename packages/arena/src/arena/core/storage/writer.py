@@ -306,6 +306,7 @@ class ResultWriter:
         )
 
         summary["schema_version"] = 1
+        summary["scoring_version"] = result.config.get("metrics", {}).get("scoring_version", 1)
         summary["complete"] = result.metadata.get("status") == "completed"
         summary["type"] = config.type
         summary["trials"] = config.trials

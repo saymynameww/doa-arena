@@ -17,6 +17,8 @@ def comparison_figure(results: list[ExperimentResult], metric: str, log: bool = 
         raise ValueError("只有参数扫描实验可以对比")
     if len({(r.config.get("sweep") or {}).get("path") for r in results}) != 1:
         raise ValueError("选中的实验扫描变量不同")
+    if len({r.config.get("metrics", {}).get("scoring_version", 1) for r in results}) != 1:
+        raise ValueError("评分版本不同，请保留旧结果并按同一版本重算后再对比")
     colors = ["#1677ff", "#fa8c16", "#13a86b", "#8b5cf6", "#e34b72", "#0891b2"]
     labels: list[str] = []
     output = go.Figure()

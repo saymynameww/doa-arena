@@ -132,6 +132,7 @@ export type MetricParameters = {
 };
 
 export type MetricsConfig = {
+  "scoring_version"?: 1 | 2;
   "include"?: Array<string>;
   "params"?: MetricParameters;
   "origins"?: Record<string, Record<string, unknown>>;

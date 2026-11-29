@@ -8,7 +8,7 @@ import numpy as np
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
-from arena_api import kit
+from arena.core.metrics.matching import match_angles
 
 from ..metrics.summary import algorithm_labels, point_metrics
 from ..runner.results import ExperimentResult, TrialResult
@@ -92,7 +92,11 @@ def build_figures(result: ExperimentResult) -> dict[str, go.Figure]:
                 trial_estimate = trial.estimates.get(label)
                 if trial_estimate is None or len(trial_estimate.angles) != len(truth(trial)):
                     continue
-                pairs, _ = kit.hungarian_matching(trial_estimate.angles, truth(trial))
+                pairs, _ = match_angles(
+                    trial_estimate.angles,
+                    truth(trial),
+                    result.config.get("metrics", {}).get("scoring_version", 1),
+                )
                 for ei, si in pairs:
                     value = (
                         trial_estimate.angles[ei] - truth(trial)[si]

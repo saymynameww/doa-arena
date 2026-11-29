@@ -4,7 +4,8 @@ from typing import Any
 
 import numpy as np
 
-from arena_api import Estimate, kit
+from arena.core.metrics.matching import match_angles
+from arena_api import Estimate
 
 from ..config import ExperimentConfig
 from ..crb import compute_stochastic_crb
@@ -52,7 +53,11 @@ def sourcewise_arrays(result: ExperimentResult, labels: list[str]) -> dict[str, 
                     and not config.metrics.params.rmse.include_failed
                 ):
                     continue
-                pairs, _ = kit.hungarian_matching(estimate.angles, truth)
+                pairs, _ = match_angles(
+                    estimate.angles,
+                    truth,
+                    result.config.get("metrics", {}).get("scoring_version", 1),
+                )
                 errors = np.full(len(truth), config.metrics.params.rmse.penalty_deg**2)
                 for ei, si in pairs:
                     errors[si] = (estimate.angles[ei] - truth[si]) ** 2

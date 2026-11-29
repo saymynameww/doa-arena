@@ -6,18 +6,22 @@ from typing import Any, TypedDict
 
 import numpy as np
 
-from arena_api import Estimate, kit
+from arena_api import Estimate
+
+from .matching import match_angles
 
 
 def match_and_compute(
     estimate: Estimate,
     truth: np.ndarray,
+    scoring_version: int = 2,
 ) -> dict[str, Any]:
     """匹配估计与真值，计算基础指标。
 
     Args:
         estimate: 估计结果
         truth: 真实角度，形状 (K,)
+        scoring_version: 评分版本，1 为历史 L1，2 为等数量排序配对。
 
     Returns:
         指标字典，包含：
@@ -33,9 +37,10 @@ def match_and_compute(
     K = len(truth)
 
     # 匹配
-    matched_pairs, matched_errors = kit.hungarian_matching(
+    matched_pairs, matched_errors = match_angles(
         estimate.angles,
         truth,
+        scoring_version,
     )
 
     # RMSE
@@ -79,6 +84,7 @@ def compute_metrics(
     truths: list[np.ndarray] | None = None,
     include_failed: bool = False,
     penalty_deg: float = 90,
+    scoring_version: int = 2,
 ) -> MetricsResult:
     """批量计算指标统计量。
 
@@ -89,6 +95,7 @@ def compute_metrics(
         truths: 每次试验的真实角度，用于随机角度或间隔扫描
         include_failed: 是否计入估计数错误的试验
         penalty_deg: 每个未匹配角度的惩罚误差
+        scoring_version: 评分版本，数量不等时仍沿用历史规则。
 
     Returns:
         统计指标字典：
@@ -105,7 +112,7 @@ def compute_metrics(
     resolutions = []
     for idx, est in enumerate(estimates):
         actual_truth = truths[idx] if truths is not None else truth
-        result = match_and_compute(est, actual_truth)
+        result = match_and_compute(est, actual_truth, scoring_version)
         if result["success"]:
             rmses.append(float(result["rmse"]))
         elif include_failed:

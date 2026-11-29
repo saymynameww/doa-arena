@@ -118,7 +118,7 @@ def summarize(root: Path) -> list[dict]:
     return rows
 
 
-def plot(rows: list[dict], output: Path, metric: str) -> None:
+def plot(rows: list[dict], output: Path, metric: str, scoring_version: int = 1) -> None:
     """两协议分列、五角度组分行；零误差保留，不用伪造正数替代。"""
     import matplotlib
 
@@ -129,7 +129,7 @@ def plot(rows: list[dict], output: Path, metric: str) -> None:
     plt.rcParams.update(
         {
             "font.size": 10,
-            "font.family": "DejaVu Serif",
+            "font.family": ["Microsoft YaHei", "DejaVu Sans"],
             "axes.spines.top": False,
             "axes.spines.right": False,
             "pdf.fonttype": 42,
@@ -137,9 +137,9 @@ def plot(rows: list[dict], output: Path, metric: str) -> None:
     )
     fig, axes = plt.subplots(5, 2, figsize=(11, 15), sharex=True)
     names = {
-        "rmse_deg": "Conditional RMSE (deg)",
-        "success_pct": "Success rate (%)",
-        "resolution_pct": "Resolution probability (%)",
+        "rmse_deg": "RMSE（°） ↓",
+        "success_pct": "成功率（%） ↑",
+        "resolution_pct": "分辨概率（%） ↑",
     }
     for col, group in enumerate(("arena_default", "training_scale")):
         for row_idx, case in enumerate(CASES):
@@ -172,6 +172,7 @@ def plot(rows: list[dict], output: Path, metric: str) -> None:
             if row_idx == 4:
                 ax.set_xlabel("SNR (dB)")
         axes[0, col].annotate(group, xy=(0.5, 1.04), xycoords="axes fraction", ha="center")
+    fig.suptitle(f"评分 v{scoring_version} · {names[metric]}", y=1.015)
     fig.legend(
         *axes[0, 0].get_legend_handles_labels(),
         loc="upper center",

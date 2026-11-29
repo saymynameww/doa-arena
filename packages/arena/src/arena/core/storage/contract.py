@@ -4,7 +4,7 @@ from typing import Any
 
 import numpy as np
 
-from arena_api import kit
+from arena.core.metrics.matching import match_angles
 
 from ..runner.results import ExperimentResult, TrialResult
 
@@ -77,7 +77,11 @@ def standard_arrays(
                     estimate = trial.estimates[label]
                     inferred[pi, ai, ti] = len(estimate.angles)
                     estimates[pi, ai, ti, : len(estimate.angles)] = estimate.angles
-                    pairs, _ = kit.hungarian_matching(estimate.angles, angles)
+                    pairs, _ = match_angles(
+                        estimate.angles,
+                        angles,
+                        result.config.get("metrics", {}).get("scoring_version", 1),
+                    )
                     for ei, si in pairs:
                         matched[pi, ai, ti, si] = estimate.angles[ei]
     data = {

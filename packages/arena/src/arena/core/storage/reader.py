@@ -19,6 +19,7 @@ def read_result(directory: Path) -> ExperimentResult:
     """读取配置、逐次真值、估计、耗时和真实空间谱。"""
     directory = Path(directory)
     config = json.loads((directory / "config.json").read_text(encoding="utf-8"))
+    config.setdefault("metrics", {}).setdefault("scoring_version", 1)
     config = ExperimentConfig.model_validate(config).model_dump(mode="json")
     metadata = json.loads((directory / "meta.json").read_text(encoding="utf-8"))
     summary = json.loads((directory / "summary.json").read_text(encoding="utf-8"))

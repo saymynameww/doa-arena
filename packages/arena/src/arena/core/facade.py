@@ -192,7 +192,16 @@ def recompute_metrics(
         **metrics,
         "params": {**previous.get("params", {}), **metrics.get("params", {})},
     }
-    result.config["metrics"] = MetricsConfig.model_validate(merged).model_dump(mode="json")
+    updated_metrics = MetricsConfig.model_validate(merged).model_dump(mode="json")
+    if updated_metrics["scoring_version"] != previous.get("scoring_version", 1):
+        import shutil
+
+        archive = output / "scoring_history" / datetime.now().strftime("%Y%m%d_%H%M%S_%f")
+        archive.mkdir(parents=True, exist_ok=False)
+        for source in output.iterdir():
+            if source.is_file():
+                shutil.copy2(source, archive / source.name)
+    result.config["metrics"] = updated_metrics
     result.metadata.setdefault("history", []).append(
         {
             "at": datetime.now().astimezone().isoformat(),
