@@ -1,0 +1,57 @@
+[
+  {
+    "name": "capon",
+    "path": "D:\\60_Zotero\\storage\\3NSMQQXF\\High-resolution frequency-wavenumber spectrum analysis_Proceedings of the IEEE_1969_Capon J..pdf",
+    "pages": 11,
+    "sha256": "99d58efbba87f69867adfe57b182e58ccdbb7cce99ad192713dabdbb3e337a14",
+    "reviewed_printed_pages": [
+      1409,
+      1410,
+      1412
+    ],
+    "doi": "10.1109/PROC.1969.7278",
+    "review_scope": "当前实现相关的核心公式、假设及数值选择；非完整论文系统复刻"
+  },
+  {
+    "name": "barabell",
+    "path": "D:\\60_Zotero\\storage\\ZLJEBFW6\\Improving the resolution performance of eigenstructure-based direction-finding algorithms_ICASSP '83. IEEE International Conference on Acoustics, Speech, and Signal Processing_1983_Barabell A..pdf",
+    "pages": 4,
+    "sha256": "5ffd64d090a5ff1f51cb436b5b0252fdc13d7eeeadb1f7f76c74f3f2b6fdd766",
+    "reviewed_printed_pages": [
+      336,
+      337,
+      338,
+      339
+    ],
+    "doi": "10.1109/ICASSP.1983.1172124",
+    "review_scope": "当前实现相关的核心公式、假设及数值选择；非完整论文系统复刻"
+  },
+  {
+    "name": "pillai",
+    "path": "D:\\60_Zotero\\storage\\YL69KVX3\\Forwardbackward spatial smoothing techniques for coherent signal identification_IEEE Transactions on Acoustics, Speech, and Signal Processing_1989_Pillai S.U..pdf",
+    "pages": 8,
+    "sha256": "3e557ddc6d38599d0b3c179f75e0642da7b446182009a4e4d972ad82d393c7fa",
+    "reviewed_printed_pages": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "doi": "10.1109/29.17496",
+    "review_scope": "当前实现相关的核心公式、假设及数值选择；非完整论文系统复刻"
+  },
+  {
+    "name": "wax",
+    "path": "D:\\60_Zotero\\storage\\LFW3ZI4K\\Detection of signals by information theoretic criteria_IEEE Transactions on Acoustics, Speech, and Signal Processing_1985_Wax M..pdf",
+    "pages": 6,
+    "sha256": "ed1ec67627318d792099046ea462a4cb66781d9fbdb7b07bc6aac1b96a7749af",
+    "reviewed_printed_pages": [
+      387,
+      388,
+      389,
+      390
+    ],
+    "doi": "10.1109/TASSP.1985.1164557",
+    "review_scope": "当前实现相关的核心公式、假设及数值选择；非完整论文系统复刻"
+  }
+]
