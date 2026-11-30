@@ -1,0 +1,2350 @@
+{
+  "round": 2,
+  "phase": "formal",
+  "manifest": "runs/algorithm_round2_20261129/formal/results.json",
+  "manifest_sha256": "260f1ec90e77936fc9b15137af34d5f7cd227073a7c32071ddee6b1da85a4cc2",
+  "protocol": "runs/algorithm_round2_20261129/formal/protocol.json",
+  "scoring_version": 2,
+  "cases": [
+    {
+      "key": "arena_default_000_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_000_A_-10_attempt1",
+      "seed": 202611291000,
+      "config_sha256": "eab5f5fc8be5e442045bb5965ffeb1f134bbcdf33d3d9fc72815edb62ec75cc3"
+    },
+    {
+      "key": "arena_default_001_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_001_A_+0_attempt1",
+      "seed": 202611291001,
+      "config_sha256": "0f6b745c29e8d9d90146c6b7f9cd8934d3d0e14770ed34463226fc8171d7241d"
+    },
+    {
+      "key": "arena_default_002_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_002_A_+10_attempt1",
+      "seed": 202611291002,
+      "config_sha256": "deaea2ef0233fba09fc2361287ee115bea7d1ccf0515496dce7b29d0cb4c59b6"
+    },
+    {
+      "key": "arena_default_003_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_003_A_+20_attempt1",
+      "seed": 202611291003,
+      "config_sha256": "819b00b3330757ac8647e487e6843871d74cf836bc5abd14531b0bb93bf6b369"
+    },
+    {
+      "key": "arena_default_004_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_004_A_-10_attempt1",
+      "seed": 202611291004,
+      "config_sha256": "084fa5fe774667c4469da75101ee011a9cd5b769386359176388addb084c3e5a"
+    },
+    {
+      "key": "arena_default_005_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_005_A_+0_attempt1",
+      "seed": 202611291005,
+      "config_sha256": "d93674360dec731b2ad4dc374b74d651551f56670676b6577c55cdadfc6a401c"
+    },
+    {
+      "key": "arena_default_006_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_006_A_+10_attempt1",
+      "seed": 202611291006,
+      "config_sha256": "286b1f879191846c758ede60e3c2c610da462567a2225c7054a1d633af889803"
+    },
+    {
+      "key": "arena_default_007_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_007_A_+20_attempt1",
+      "seed": 202611291007,
+      "config_sha256": "5853445a73f52e24b3966372557d971c8cfb198d58ae0a1aefc4e4a26c6ac1c3"
+    },
+    {
+      "key": "arena_default_008_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_008_A_-10_attempt1",
+      "seed": 202611291008,
+      "config_sha256": "fd6f8acd50dfa733d3c56488b317a6f38e573960e7186b158e895bf442c14fb0"
+    },
+    {
+      "key": "arena_default_009_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_009_A_+0_attempt1",
+      "seed": 202611291009,
+      "config_sha256": "6621bd8e6233fe53ad8b3f3ae18d4dcb4a18e792d2ffbac32015a557df31092f"
+    },
+    {
+      "key": "arena_default_010_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_010_A_+10_attempt1",
+      "seed": 202611291010,
+      "config_sha256": "2073dbdb4c39567fe3593802940d542c95eae437afafd5b9970e11defe71de46"
+    },
+    {
+      "key": "arena_default_011_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_011_A_+20_attempt1",
+      "seed": 202611291011,
+      "config_sha256": "9c43540c49f3019a289e7f7a3f78ec6266322233345ba115dbf6b8cda82290ac"
+    },
+    {
+      "key": "arena_default_012_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_012_A_-10_attempt1",
+      "seed": 202611291012,
+      "config_sha256": "97f0381caee3e00dc2d404e3e9c63fee39292cfeed54a6aa9970b30c294db43e"
+    },
+    {
+      "key": "arena_default_013_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_013_A_+0_attempt1",
+      "seed": 202611291013,
+      "config_sha256": "1ef7cd919f613b00e21112894a67611bf76823e97d43945da06dca76fb658c52"
+    },
+    {
+      "key": "arena_default_014_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_014_A_+10_attempt1",
+      "seed": 202611291014,
+      "config_sha256": "3d02696f823dbe8afb4339889284ad90b0872458f209e5771d464bc5caf53fad"
+    },
+    {
+      "key": "arena_default_015_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_015_A_+20_attempt1",
+      "seed": 202611291015,
+      "config_sha256": "7c4b19aad869a92228e93d49924804b23a1ba7103b5f59e08e236f6c48fa9d8d"
+    },
+    {
+      "key": "arena_default_016_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_016_A_-10_attempt1",
+      "seed": 202611291016,
+      "config_sha256": "5502e19edf7b7ac2df254dc290a6708be656459cb8dff097e422414dd0b25380"
+    },
+    {
+      "key": "arena_default_017_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_017_A_+0_attempt1",
+      "seed": 202611291017,
+      "config_sha256": "17174c235b7161a3d2b6a98bd7254522ca8bfdb4406ae932872449a949efe35a"
+    },
+    {
+      "key": "arena_default_018_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_018_A_+10_attempt1",
+      "seed": 202611291018,
+      "config_sha256": "2cf4c32064acd691b4df628560abf40efdbecde528e4cf307377a46b17387220"
+    },
+    {
+      "key": "arena_default_019_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_019_A_+20_attempt1",
+      "seed": 202611291019,
+      "config_sha256": "103afe8555364118c693afeb54589a846bd62980f86334fc9a70abedebeef9a8"
+    },
+    {
+      "key": "arena_default_020_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_020_A_-10_attempt1",
+      "seed": 202611291020,
+      "config_sha256": "3145314d49b0f6829eadbe49c045413476614ec7091020f5f561189000c2eaa3"
+    },
+    {
+      "key": "arena_default_021_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_021_A_+0_attempt1",
+      "seed": 202611291021,
+      "config_sha256": "778135316d74565cc9b84662f7a6309aaeaa0b831f0a4cbeea04e867a23e5112"
+    },
+    {
+      "key": "arena_default_022_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_022_A_+10_attempt1",
+      "seed": 202611291022,
+      "config_sha256": "8e037800bae758c343206d356994e12a1e2b7015f89c1b66458c2fe6d08602e0"
+    },
+    {
+      "key": "arena_default_023_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_023_A_+20_attempt1",
+      "seed": 202611291023,
+      "config_sha256": "771517b94803be9605453826c6ee6630e292fad2cbb36bec653c664f899bb549"
+    },
+    {
+      "key": "arena_default_024_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_024_A_-10_attempt1",
+      "seed": 202611291024,
+      "config_sha256": "5da7d325d99100b184954bb79c2f5ea5aa28c181c5be818a6b9f6a31e24403be"
+    },
+    {
+      "key": "arena_default_025_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_025_A_+0_attempt1",
+      "seed": 202611291025,
+      "config_sha256": "406e3dcb306918ac4dcf8002fb5446786dc1ff1b46df1a3e8d1b4f71095cd51e"
+    },
+    {
+      "key": "arena_default_026_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_026_A_+10_attempt1",
+      "seed": 202611291026,
+      "config_sha256": "1f8e2dc36540da1e6d633361285311b131d38e4b2520a8f36ca0419baa4b670b"
+    },
+    {
+      "key": "arena_default_027_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_027_A_+20_attempt1",
+      "seed": 202611291027,
+      "config_sha256": "5a23082831a79c3cdd75844f2296e1f5bda963fbdcfa755921d99ba02043a23b"
+    },
+    {
+      "key": "arena_default_028_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_028_A_-10_attempt1",
+      "seed": 202611291028,
+      "config_sha256": "764d818504b05c1f4a7482a799c82a4843eea2fc1d6485b1742c113f8e076d97"
+    },
+    {
+      "key": "arena_default_029_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_029_A_+0_attempt1",
+      "seed": 202611291029,
+      "config_sha256": "ea2c16ee43f33a7c04528f4180277e99e30274fc8475aa937ab274f6ab83d32f"
+    },
+    {
+      "key": "arena_default_030_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_030_A_+10_attempt1",
+      "seed": 202611291030,
+      "config_sha256": "91c82b69a217c29f46834dac6eb068b25163be151ca5d10f141c1be980b3cd25"
+    },
+    {
+      "key": "arena_default_031_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_031_A_+20_attempt1",
+      "seed": 202611291031,
+      "config_sha256": "ba7d3dccc610e4bbbc2be591e1d59b0e47ef8696978c7309090e016fe809e204"
+    },
+    {
+      "key": "arena_default_032_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_032_A_-10_attempt1",
+      "seed": 202611291032,
+      "config_sha256": "24bb7d34a7be9ee62cf05a88de94a009860f5346e6c32b084b9e714bab59b2b2"
+    },
+    {
+      "key": "arena_default_033_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_033_A_+0_attempt1",
+      "seed": 202611291033,
+      "config_sha256": "4106d032a48cf01df9908fb6ee9c41c5e847efdd6b5f3d22a285b04fdf036916"
+    },
+    {
+      "key": "arena_default_034_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_034_A_+10_attempt1",
+      "seed": 202611291034,
+      "config_sha256": "8067205e7e65f77c6983f0ca009ffe87fde1559ee98345ab1446eb3022c7febf"
+    },
+    {
+      "key": "arena_default_035_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_035_A_+20_attempt1",
+      "seed": 202611291035,
+      "config_sha256": "9973a394ba89d24267db3882b15c1bb4af99a8435b08a8c95dba7376ebdccd09"
+    },
+    {
+      "key": "arena_default_036_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_036_A_-10_attempt1",
+      "seed": 202611291036,
+      "config_sha256": "82406809089fa659b007389b3b852add82c8845a25e344b29ee84d7fb55cb2f1"
+    },
+    {
+      "key": "arena_default_037_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_037_A_+0_attempt1",
+      "seed": 202611291037,
+      "config_sha256": "ba04217879a9a0459790783665012d3589b546ad15df1eaaf77f76a35c06616f"
+    },
+    {
+      "key": "arena_default_038_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_038_A_+10_attempt1",
+      "seed": 202611291038,
+      "config_sha256": "97b6e0e6bf2110e85c498bdca29132af916f5aca5750ca25e06e0b88852d5c88"
+    },
+    {
+      "key": "arena_default_039_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_039_A_+20_attempt1",
+      "seed": 202611291039,
+      "config_sha256": "887373397f43bcada9ec8622650992531319b7b06bcfc88ffa211714bcc2e41a"
+    },
+    {
+      "key": "arena_default_040_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_040_A_-10_attempt1",
+      "seed": 202611291040,
+      "config_sha256": "2ccf55d34b1ed271672f8d3b3996bb60d03e6300059dad02e168fd63f0714273"
+    },
+    {
+      "key": "arena_default_041_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_041_A_+0_attempt1",
+      "seed": 202611291041,
+      "config_sha256": "c1e145ad20a5e6c4e3fa2aabfca68a483320340966dcc22b1a09a56d662bded5"
+    },
+    {
+      "key": "arena_default_042_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_042_A_+10_attempt1",
+      "seed": 202611291042,
+      "config_sha256": "a911d9cf79d6996adc8e37fbc364573a81fe94e88e5c349d7d3a9fee4366212c"
+    },
+    {
+      "key": "arena_default_043_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_043_A_+20_attempt1",
+      "seed": 202611291043,
+      "config_sha256": "568b82eb931fd85b8ceba46a381782ddc4f73d62b037e1a3642d025df131dd06"
+    },
+    {
+      "key": "arena_default_044_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_044_A_-10_attempt1",
+      "seed": 202611291044,
+      "config_sha256": "a227cc93fb61b671a9363bf219fc5c91a8780adb54548c1497dedad0f76d9d45"
+    },
+    {
+      "key": "arena_default_045_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_045_A_+0_attempt1",
+      "seed": 202611291045,
+      "config_sha256": "60b72e09091691b97f666869ba88f624f45aa3fcf5fb7a25746c697b539c9cfd"
+    },
+    {
+      "key": "arena_default_046_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_046_A_+10_attempt1",
+      "seed": 202611291046,
+      "config_sha256": "013b6e18e368dd00265447ebe4572473e9c620a067de65a66f0678bd847c5e16"
+    },
+    {
+      "key": "arena_default_047_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_047_A_+20_attempt1",
+      "seed": 202611291047,
+      "config_sha256": "bdebd4c552f0a7c8ae72eeee71bf7903f9afc93962f063dbb0b810e182686411"
+    },
+    {
+      "key": "arena_default_048_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_048_A_-10_attempt1",
+      "seed": 202611291048,
+      "config_sha256": "ef4af49032d293108c6278683f1b210ce31c8965cdaf10c1663943837d491606"
+    },
+    {
+      "key": "arena_default_049_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_049_A_+0_attempt1",
+      "seed": 202611291049,
+      "config_sha256": "c181d998fa93d2c7a5742b5162db041d457e3e691bb76594ddf52aa70227f45d"
+    },
+    {
+      "key": "arena_default_050_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_050_A_+10_attempt1",
+      "seed": 202611291050,
+      "config_sha256": "6c92c86e8bf6b2e3c209e1d4b2953b4baa6451aaed3f3d98425c0bf3c4878a22"
+    },
+    {
+      "key": "arena_default_051_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_051_A_+20_attempt1",
+      "seed": 202611291051,
+      "config_sha256": "86085e10ab447503d0bc25683f1fb7d909cf1eab8e851aa068473db029bede6e"
+    },
+    {
+      "key": "arena_default_052_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_052_A_-10_attempt1",
+      "seed": 202611291052,
+      "config_sha256": "99d7860f833637eb078172ac5649bbfa4b6cce5f1ee1731c0fa2cf87e4a8ca09"
+    },
+    {
+      "key": "arena_default_053_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_053_A_+0_attempt1",
+      "seed": 202611291053,
+      "config_sha256": "ebb1f1c29ccf5ee5c4b806049b55f62e24f2990aa0b33055f7db1b7de4fed730"
+    },
+    {
+      "key": "arena_default_054_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_054_A_+10_attempt1",
+      "seed": 202611291054,
+      "config_sha256": "455b6add9a021e01e57ff512d9deab335fe782e36b8d887c898e6e1599aced0c"
+    },
+    {
+      "key": "arena_default_055_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_055_A_+20_attempt1",
+      "seed": 202611291055,
+      "config_sha256": "7d75ec6d98cca2261c3804149d6ea249322313a9f6ae86b06c159a017764214f"
+    },
+    {
+      "key": "arena_default_056_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_056_A_-10_attempt1",
+      "seed": 202611291056,
+      "config_sha256": "26bead25cfbbbc9af8d13e0e52f72c3effe1ed4ef1d1e1b48a15f240ca22fccd"
+    },
+    {
+      "key": "arena_default_057_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_057_A_+0_attempt1",
+      "seed": 202611291057,
+      "config_sha256": "f2d53f8bb0199ff78b9a8ea65ae8b2b3279cb3b625ddcaa1a7804938aee26e79"
+    },
+    {
+      "key": "arena_default_058_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_058_A_+10_attempt1",
+      "seed": 202611291058,
+      "config_sha256": "7618ad492d42270e0117bb04698729f5e4f78193dffad2c04b587ebb0ff27fd0"
+    },
+    {
+      "key": "arena_default_059_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_059_A_+20_attempt1",
+      "seed": 202611291059,
+      "config_sha256": "390da656caa86d7b7087a726bd7b2b3a837425ab332aa355d3c2a97e8a71e4a5"
+    },
+    {
+      "key": "arena_default_060_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_060_A_-10_attempt1",
+      "seed": 202611291060,
+      "config_sha256": "b4cc4047f7638453d8ec887f4fa3a8e8f0b895373d92b475fca4fa17c0248f49"
+    },
+    {
+      "key": "arena_default_061_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_061_A_+0_attempt1",
+      "seed": 202611291061,
+      "config_sha256": "e73c480625debf7d8c80128cdf8514d8e07fbb5fe599df131df9f061f32e08a4"
+    },
+    {
+      "key": "arena_default_062_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_062_A_+10_attempt1",
+      "seed": 202611291062,
+      "config_sha256": "52e85fb5b7f6efa5892604279559cc7478612b7207994bea96aeecf39ffcf85b"
+    },
+    {
+      "key": "arena_default_063_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_063_A_+20_attempt1",
+      "seed": 202611291063,
+      "config_sha256": "f26e4d36a95cdad9a3a37cd24d08f810d312ba8738ed9a054086d399d4003cbc"
+    },
+    {
+      "key": "arena_default_064_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_064_B_-5_attempt1",
+      "seed": 202611291064,
+      "config_sha256": "3a543c9f9cfe2e7a8e55d10f9ed51858c7473b8358e3563dfa2b7076c84a5c75"
+    },
+    {
+      "key": "arena_default_065_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_065_B_+5_attempt1",
+      "seed": 202611291065,
+      "config_sha256": "a2b6927e2255d2ec9a7ead5a452e1f30e742cac74b92358ca72689fa42d60dc5"
+    },
+    {
+      "key": "arena_default_066_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_066_B_+15_attempt1",
+      "seed": 202611291066,
+      "config_sha256": "aab2519a556b76ca76ce4e066b539d17d769b656cc058b2ab68ceb57a5e1c0a5"
+    },
+    {
+      "key": "arena_default_067_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_067_B_+25_attempt1",
+      "seed": 202611291067,
+      "config_sha256": "dee5283bdf5173bc7e4093967339ca7663e39886f164708afb12adcc1684f6ca"
+    },
+    {
+      "key": "arena_default_068_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_068_B_-5_attempt1",
+      "seed": 202611291068,
+      "config_sha256": "f5f000ef7d4648f775e820cce59fa74295469271c18ceaac0bf4de243cd67944"
+    },
+    {
+      "key": "arena_default_069_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_069_B_+5_attempt1",
+      "seed": 202611291069,
+      "config_sha256": "8e1a4599b9c3c33674db535df6dce777a526f93a477b0633f9aac653c000840e"
+    },
+    {
+      "key": "arena_default_070_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_070_B_+15_attempt1",
+      "seed": 202611291070,
+      "config_sha256": "9047fc952e6d71a86a804ca5e3a9594732b7aa852599249db601ab7989c38b1b"
+    },
+    {
+      "key": "arena_default_071_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_071_B_+25_attempt1",
+      "seed": 202611291071,
+      "config_sha256": "a897f201123311240a81f21b0f70fae0b2d9a8244eaabc1c976997710b3b89e5"
+    },
+    {
+      "key": "arena_default_072_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_072_B_-5_attempt1",
+      "seed": 202611291072,
+      "config_sha256": "3e5a8c3dc206ba2e7d643b547be72c0581da4b49f032968c0a17f603c3bae4de"
+    },
+    {
+      "key": "arena_default_073_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_073_B_+5_attempt1",
+      "seed": 202611291073,
+      "config_sha256": "013e5e9bec854179eccd2b1fe91682c3519c6bb171f17951fc35756815709687"
+    },
+    {
+      "key": "arena_default_074_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_074_B_+15_attempt1",
+      "seed": 202611291074,
+      "config_sha256": "14a79ec453e9baff748762e5db29b1dbac5b0f05ce12d51442d15792e7d56714"
+    },
+    {
+      "key": "arena_default_075_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_075_B_+25_attempt1",
+      "seed": 202611291075,
+      "config_sha256": "30485f91410a91b7c87a072dc90395d02ce3f614d40e5a06e5fb973db2318b8e"
+    },
+    {
+      "key": "arena_default_076_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_076_B_-5_attempt1",
+      "seed": 202611291076,
+      "config_sha256": "083f270a380e09b27d9f0996bcd321366d34619cda002f425aef615fa8988585"
+    },
+    {
+      "key": "arena_default_077_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_077_B_+5_attempt1",
+      "seed": 202611291077,
+      "config_sha256": "37a2ed19d46738f946b85a9cf1659d00cc6c306726d9d910db25c1165170bb78"
+    },
+    {
+      "key": "arena_default_078_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_078_B_+15_attempt1",
+      "seed": 202611291078,
+      "config_sha256": "524182e23140f879e5445500691ea07e0586d53ffe25c85558277985bc059153"
+    },
+    {
+      "key": "arena_default_079_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_079_B_+25_attempt1",
+      "seed": 202611291079,
+      "config_sha256": "63adee78235137c0b2fdd087c0cca3add0d78eb54b5933050a9b2e1cda17bde4"
+    },
+    {
+      "key": "arena_default_080_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_080_B_-5_attempt1",
+      "seed": 202611291080,
+      "config_sha256": "15e7b89c5bc961e95aaabafad7989829818fa0d6975d597fd73cc7639c9959a8"
+    },
+    {
+      "key": "arena_default_081_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_081_B_+5_attempt1",
+      "seed": 202611291081,
+      "config_sha256": "3ff734833ce9672829ff62bedb5b6db691570308391fe8030542de34d5ae5898"
+    },
+    {
+      "key": "arena_default_082_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_082_B_+15_attempt1",
+      "seed": 202611291082,
+      "config_sha256": "012f94b08802e7f8a04773bb3db83cf1b9e9ff1e3b106ee2cea2993925818d6f"
+    },
+    {
+      "key": "arena_default_083_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_083_B_+25_attempt1",
+      "seed": 202611291083,
+      "config_sha256": "9d1baa7be315d381c05318df2b681e09784aff1cab126b61cbe94c4418c8d36a"
+    },
+    {
+      "key": "arena_default_084_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_084_B_-5_attempt1",
+      "seed": 202611291084,
+      "config_sha256": "b7bfbabbe68fad9d4574113e7c69b5f226de54b04f3e92733ca52cad92d9305a"
+    },
+    {
+      "key": "arena_default_085_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_085_B_+5_attempt1",
+      "seed": 202611291085,
+      "config_sha256": "f07bb2a649a3555f477511599de15cfd9d82d535620a26b80cb3019ed3147d3a"
+    },
+    {
+      "key": "arena_default_086_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_086_B_+15_attempt1",
+      "seed": 202611291086,
+      "config_sha256": "3b3a1b18ed574ee154a9ed6b905f03b38eca47d71f7c4282ce7371bff8d4cefc"
+    },
+    {
+      "key": "arena_default_087_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_087_B_+25_attempt1",
+      "seed": 202611291087,
+      "config_sha256": "f5a025ddcea017e45677c48e2deaadac72918992188893f41cc79f89091d957e"
+    },
+    {
+      "key": "arena_default_088_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_088_B_-5_attempt1",
+      "seed": 202611291088,
+      "config_sha256": "98a37e5fd451c8f1e57c6aa2e54d9c8e66143bea40c309bb886fd2cb6638ab57"
+    },
+    {
+      "key": "arena_default_089_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_089_B_+5_attempt1",
+      "seed": 202611291089,
+      "config_sha256": "3912040a470f1806c710066a6a0f002143a8f3a7eef7cd7970c0f719f0852fc9"
+    },
+    {
+      "key": "arena_default_090_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_090_B_+15_attempt1",
+      "seed": 202611291090,
+      "config_sha256": "50187e02369128278177bac6479a345a2687b4f48a89e588a3e4ca34508369b8"
+    },
+    {
+      "key": "arena_default_091_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_091_B_+25_attempt1",
+      "seed": 202611291091,
+      "config_sha256": "f5658f57dc46003de79ff44171165c41bde782aa41e4bf1ea6ca55baa1acaca0"
+    },
+    {
+      "key": "arena_default_092_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_092_B_-5_attempt1",
+      "seed": 202611291092,
+      "config_sha256": "42aea43ba9f7988287938078c806c75cf00ccc986658e4474b90cc266202eb7e"
+    },
+    {
+      "key": "arena_default_093_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_093_B_+5_attempt1",
+      "seed": 202611291093,
+      "config_sha256": "fb919bce0c4b5f197795be95872f3c4fe34b8dd9a68bfdfec2a49a864ad1ab7f"
+    },
+    {
+      "key": "arena_default_094_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_094_B_+15_attempt1",
+      "seed": 202611291094,
+      "config_sha256": "aa058ceccf7ca5e247054bfbfcd2f4a9ce48da4edbe4bdd31329fb2cff364df7"
+    },
+    {
+      "key": "arena_default_095_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_095_B_+25_attempt1",
+      "seed": 202611291095,
+      "config_sha256": "3a69e547c6c5a053309c7f9ed328cf9e1799a494f25f9141aa870945e02c56ed"
+    },
+    {
+      "key": "arena_default_096_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_096_B_-5_attempt1",
+      "seed": 202611291096,
+      "config_sha256": "a89c245bb0b4490f3de78c82177d192bba8d896b7d938c2c4c8a8ea7a53e5d8f"
+    },
+    {
+      "key": "arena_default_097_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_097_B_+5_attempt1",
+      "seed": 202611291097,
+      "config_sha256": "9a6dbf076b8b9f1749a145416948bda6003fb77ed6e09ad5ae4e2453fa5b4c89"
+    },
+    {
+      "key": "arena_default_098_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_098_B_+15_attempt1",
+      "seed": 202611291098,
+      "config_sha256": "f40236ebdb88d3e7661508dcacfe9e86540474ef14d0e5c3f0f9900158ea6d26"
+    },
+    {
+      "key": "arena_default_099_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_099_B_+25_attempt1",
+      "seed": 202611291099,
+      "config_sha256": "46b24dc6cdf205853d29fb393d0adb0b049ab685924561cf4afc2607a215d319"
+    },
+    {
+      "key": "arena_default_100_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_100_B_-5_attempt1",
+      "seed": 202611291100,
+      "config_sha256": "5cc01bc8cf91a0b28cc3e2e56fadbf7e356aa7621ca70b19a8462334a3227359"
+    },
+    {
+      "key": "arena_default_101_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_101_B_+5_attempt1",
+      "seed": 202611291101,
+      "config_sha256": "049c97fc28f229ebb8a7688fbf93cd46f5a35afd87cbe4b95d1c497c857f95d2"
+    },
+    {
+      "key": "arena_default_102_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_102_B_+15_attempt1",
+      "seed": 202611291102,
+      "config_sha256": "0605c8a136467f78e0582552075cfe5cf080015b7d76f9e342bb59b3528d7ea2"
+    },
+    {
+      "key": "arena_default_103_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_103_B_+25_attempt1",
+      "seed": 202611291103,
+      "config_sha256": "263400cf0c8ca6500bdf5b3c492995a66ee67bbc8b4f379d19e2a6505d2fe57b"
+    },
+    {
+      "key": "arena_default_104_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_104_B_-5_attempt1",
+      "seed": 202611291104,
+      "config_sha256": "b27b97aa70fd3837ef9840993dc2478ca1c15709722c8bb7558202c905fdbeb9"
+    },
+    {
+      "key": "arena_default_105_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_105_B_+5_attempt1",
+      "seed": 202611291105,
+      "config_sha256": "cb79fe893c6b9fedbe92de9986aa34508ab4866d7145ce348e04df7f102660d9"
+    },
+    {
+      "key": "arena_default_106_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_106_B_+15_attempt1",
+      "seed": 202611291106,
+      "config_sha256": "690743760475219d382c73be3c87f9748189c40174b6a8a25630c5e667daa5cc"
+    },
+    {
+      "key": "arena_default_107_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_107_B_+25_attempt1",
+      "seed": 202611291107,
+      "config_sha256": "b01785c17501001bae61c63fd35d80406c4188fd8875b86cb008ea429b5f866b"
+    },
+    {
+      "key": "arena_default_108_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_108_B_-5_attempt1",
+      "seed": 202611291108,
+      "config_sha256": "a901156898e132c177a2855ff3d50210e9c4cca0117f4ad701071b8b013fc7b0"
+    },
+    {
+      "key": "arena_default_109_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_109_B_+5_attempt1",
+      "seed": 202611291109,
+      "config_sha256": "79e2e70c01f48c5665612169bf5bdd9b8b20206ead19b2a4cf6219864cfa547a"
+    },
+    {
+      "key": "arena_default_110_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_110_B_+15_attempt1",
+      "seed": 202611291110,
+      "config_sha256": "04a91c2a28126e9f7f1598c2186cbcc111a1cb43ac0b60c5417a265631c5b60b"
+    },
+    {
+      "key": "arena_default_111_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_111_B_+25_attempt1",
+      "seed": 202611291111,
+      "config_sha256": "f9f41beddff20e0925de89f9cb3206a9c86ee1bbf1d594d87540f496ff286912"
+    },
+    {
+      "key": "arena_default_112_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_112_B_-5_attempt1",
+      "seed": 202611291112,
+      "config_sha256": "886a5e1dd47dfc1db1d4221aadfed56223ab206c0acf41c65b59c6a0716a1cea"
+    },
+    {
+      "key": "arena_default_113_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_113_B_+5_attempt1",
+      "seed": 202611291113,
+      "config_sha256": "998046292d820a7a0ca7d73e62877bc78c9077c82251b0bdb02ccb1b76845c03"
+    },
+    {
+      "key": "arena_default_114_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_114_B_+15_attempt1",
+      "seed": 202611291114,
+      "config_sha256": "1da0f556588821cd6f69159debbce6d6870241603306fa8aef45fb5d1cc3025a"
+    },
+    {
+      "key": "arena_default_115_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_115_B_+25_attempt1",
+      "seed": 202611291115,
+      "config_sha256": "b35934d1365edd7b472964d348b5d4630f04c654b175a522efb6f2ecdac4d7f4"
+    },
+    {
+      "key": "arena_default_116_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_116_B_-5_attempt1",
+      "seed": 202611291116,
+      "config_sha256": "0eb06336d2a247e8aed877fb1a592db432ca1800fbf9b1e239eb2232a59341aa"
+    },
+    {
+      "key": "arena_default_117_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_117_B_+5_attempt1",
+      "seed": 202611291117,
+      "config_sha256": "9434aef924642921e65a623004c43e87ed69bed6a972aaa0d880c51984217280"
+    },
+    {
+      "key": "arena_default_118_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_118_B_+15_attempt1",
+      "seed": 202611291118,
+      "config_sha256": "ac84efee705bcfde36d92ccdc836466c5dd3a27ad3a0206fecf3ca3be07a7491"
+    },
+    {
+      "key": "arena_default_119_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_119_B_+25_attempt1",
+      "seed": 202611291119,
+      "config_sha256": "b73fb08f464d58c0ac46b39c6391b7fd51b1b0277b1087f70cdacb485930dc41"
+    },
+    {
+      "key": "arena_default_120_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_120_B_-5_attempt1",
+      "seed": 202611291120,
+      "config_sha256": "d4a43eaa8cae8008b79f591d0de8065cc3b68499e3cc63287be1cd05e9af00db"
+    },
+    {
+      "key": "arena_default_121_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_121_B_+5_attempt1",
+      "seed": 202611291121,
+      "config_sha256": "a6bb793a8aceb91480898959d726a3114e0f1f1b1772b58d45ea662da9aed586"
+    },
+    {
+      "key": "arena_default_122_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_122_B_+15_attempt1",
+      "seed": 202611291122,
+      "config_sha256": "127e0f501c79a1137961ee6375ed70dce0cb5c236d378d4aaf51b520ad652a18"
+    },
+    {
+      "key": "arena_default_123_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_123_B_+25_attempt1",
+      "seed": 202611291123,
+      "config_sha256": "ac7b32dab45c04c0d6a20d97785d98c85f8ee39e6ffeadc932b27c1112e547e4"
+    },
+    {
+      "key": "arena_default_124_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_124_B_-5_attempt1",
+      "seed": 202611291124,
+      "config_sha256": "75027e956706f369155032a578a8b0bd0d3add85abc519410db47ac7005e442b"
+    },
+    {
+      "key": "arena_default_125_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_125_B_+5_attempt1",
+      "seed": 202611291125,
+      "config_sha256": "95c5f7b8c0afec87438bc4ff33e6db48b2022496e28c007d1d9174518a7f9093"
+    },
+    {
+      "key": "arena_default_126_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_126_B_+15_attempt1",
+      "seed": 202611291126,
+      "config_sha256": "167780f4e7c04f7662d12bdf69388b166c9707cff12053f97b7a7e32f14f9d8e"
+    },
+    {
+      "key": "arena_default_127_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_127_B_+25_attempt1",
+      "seed": 202611291127,
+      "config_sha256": "3bd101a0fbd183649bff27f3ea3f2b38849ce3f582caca50b8ccb4d386546add"
+    },
+    {
+      "key": "arena_default_128_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_128_B_-5_attempt1",
+      "seed": 202611291128,
+      "config_sha256": "db8c5d3a01459050a3afd2adc4b146bf105f4f8767562783d87f7216683dd665"
+    },
+    {
+      "key": "arena_default_129_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_129_B_+5_attempt1",
+      "seed": 202611291129,
+      "config_sha256": "868017470854d203c9f5e4b97ecafe947ec6dfe21198270c4c80aa785aa88bbd"
+    },
+    {
+      "key": "arena_default_130_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_130_B_+15_attempt1",
+      "seed": 202611291130,
+      "config_sha256": "08f769a46a616e3003ab987cf07643eedbd1fb4c4bf96f4fe3c526316f4eded5"
+    },
+    {
+      "key": "arena_default_131_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_131_B_+25_attempt1",
+      "seed": 202611291131,
+      "config_sha256": "01b0e839697ffeedcf6da8e5fdc9a63af4582ad1b26337af38a9028e2e11cce7"
+    },
+    {
+      "key": "arena_default_132_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_132_B_-5_attempt1",
+      "seed": 202611291132,
+      "config_sha256": "515c6d15af1e958db20fc2ef99ad6c269c4d4e709635eda8491e221c6a5a237f"
+    },
+    {
+      "key": "arena_default_133_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_133_B_+5_attempt1",
+      "seed": 202611291133,
+      "config_sha256": "d21323ac96a5b9763706f37824381ca6bc3a443aa59bf033ae2ac52419fe46b9"
+    },
+    {
+      "key": "arena_default_134_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_134_B_+15_attempt1",
+      "seed": 202611291134,
+      "config_sha256": "87e723dae621f1f78ede2a420c114da8363f1f457bc5ba649c207c251dbaaeb0"
+    },
+    {
+      "key": "arena_default_135_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_135_B_+25_attempt1",
+      "seed": 202611291135,
+      "config_sha256": "44ebd8715d4be3de96958b055a18ee839196713bc0314d0c37f6b0b44f806791"
+    },
+    {
+      "key": "arena_default_136_C1_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_136_C1_+10_attempt1",
+      "seed": 202611291136,
+      "config_sha256": "26c09b084b25c0c7dc71480e76d4ddcba35d07f0e0db9849c7f1ffc487c1565b"
+    },
+    {
+      "key": "arena_default_137_C1_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_137_C1_+20_attempt1",
+      "seed": 202611291137,
+      "config_sha256": "6b4d6fce53310f05ed83e0827d17991b044642bb305eaf52f4b5cd24a2982dc0"
+    },
+    {
+      "key": "arena_default_138_C1_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_138_C1_+30_attempt1",
+      "seed": 202611291138,
+      "config_sha256": "28abdfa0890a3d22f23a219632c17c4d21154133a4fd0bea90171ded13484710"
+    },
+    {
+      "key": "arena_default_139_C1_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_139_C1_+10_attempt1",
+      "seed": 202611291139,
+      "config_sha256": "1b77c9705bff85c7bcc4ac27aa59a3d468c9b56da21664c82d2903fa9b6bfe7a"
+    },
+    {
+      "key": "arena_default_140_C1_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_140_C1_+20_attempt1",
+      "seed": 202611291140,
+      "config_sha256": "9d29b839a8b0c1b24e102d5ee4f369ec76cc98c4e571391cbeba9abf674a8745"
+    },
+    {
+      "key": "arena_default_141_C1_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_141_C1_+30_attempt1",
+      "seed": 202611291141,
+      "config_sha256": "0c2d9f4fedc614c27b1a4dfd345486c98e973da181279d16c4c68f44c4ee9b07"
+    },
+    {
+      "key": "arena_default_142_C1_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_142_C1_+10_attempt1",
+      "seed": 202611291142,
+      "config_sha256": "bc36c6dfe16d8aca107fd774e99e3167b7b868cd541ea0742f9ac472254e6177"
+    },
+    {
+      "key": "arena_default_143_C1_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_143_C1_+20_attempt1",
+      "seed": 202611291143,
+      "config_sha256": "34c303768b9cd45b19a9b224aa931fab9936a65564982f3d15582c2efa89623a"
+    },
+    {
+      "key": "arena_default_144_C1_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_144_C1_+30_attempt1",
+      "seed": 202611291144,
+      "config_sha256": "e121b3c08359908800688b47761c7ae94947fcf835b6af101983b5492b49fd39"
+    },
+    {
+      "key": "arena_default_145_C1_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_145_C1_+10_attempt1",
+      "seed": 202611291145,
+      "config_sha256": "da8c03f8af70805247ebd0e068127b812fbb65fb1da383793dae01008e45aca7"
+    },
+    {
+      "key": "arena_default_146_C1_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_146_C1_+20_attempt1",
+      "seed": 202611291146,
+      "config_sha256": "171a58e172e1d99092ec58cc14b09063d867ed4f1bba5326de42f1ee0405b8f4"
+    },
+    {
+      "key": "arena_default_147_C1_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_147_C1_+30_attempt1",
+      "seed": 202611291147,
+      "config_sha256": "b29a5c8131c589adf477c738f2edeb7b7286b8203297d7cf7f85147402d9c6ab"
+    },
+    {
+      "key": "arena_default_148_C2_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_148_C2_+0_attempt1",
+      "seed": 202611291148,
+      "config_sha256": "0a1946a0a6216d0f5b6e0351285848cf5f559444dd006debb3ba524813fb8f2f"
+    },
+    {
+      "key": "arena_default_149_C2_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_149_C2_+10_attempt1",
+      "seed": 202611291149,
+      "config_sha256": "49c097c79d356fc36aa55768ded6059dcee50c652568a33c22d5c1aad1029582"
+    },
+    {
+      "key": "arena_default_150_C2_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_150_C2_+20_attempt1",
+      "seed": 202611291150,
+      "config_sha256": "9d42dde5f1e2b727a85cc3655e675ac9e6fc43f32e7660237534e2f1b3f7f423"
+    },
+    {
+      "key": "arena_default_151_C2_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_151_C2_+30_attempt1",
+      "seed": 202611291151,
+      "config_sha256": "aad64550cf53a63c3f960ac9512b53e9a3ddc79e71c0d491f39802216270ae77"
+    },
+    {
+      "key": "arena_default_152_C2_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_152_C2_+0_attempt1",
+      "seed": 202611291152,
+      "config_sha256": "447092da981f17a19e85ef13ef24e26f07ba6ec119e3c55091ccc35ec630e27d"
+    },
+    {
+      "key": "arena_default_153_C2_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_153_C2_+10_attempt1",
+      "seed": 202611291153,
+      "config_sha256": "e576f4103b951a5536c67507f6452aaebe2c891728cf896d8c7c670891647933"
+    },
+    {
+      "key": "arena_default_154_C2_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_154_C2_+20_attempt1",
+      "seed": 202611291154,
+      "config_sha256": "62233fcdd104ab962f27aab46bfade2629d9b5f64e6f7540fde12a86e48d6f9a"
+    },
+    {
+      "key": "arena_default_155_C2_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_155_C2_+30_attempt1",
+      "seed": 202611291155,
+      "config_sha256": "4f5f29163aaf4b82e14d7b3d9e0f4b1163d7a62f8a421150c53da1882778fe2a"
+    },
+    {
+      "key": "arena_default_156_C2_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_156_C2_+0_attempt1",
+      "seed": 202611291156,
+      "config_sha256": "194f4755ad2dd011da93b26c5d16a46b42396c256807eb87708523f89a415c33"
+    },
+    {
+      "key": "arena_default_157_C2_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_157_C2_+10_attempt1",
+      "seed": 202611291157,
+      "config_sha256": "3dd335c9966c1626cc98926d78cee8ad2e6dc6511fd1f976d613afbbacccb1a7"
+    },
+    {
+      "key": "arena_default_158_C2_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_158_C2_+20_attempt1",
+      "seed": 202611291158,
+      "config_sha256": "93bd5fa1ea42d45aaec295f33c3e103b14772841881d1f2a1c9fa780744ec538"
+    },
+    {
+      "key": "arena_default_159_C2_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_159_C2_+30_attempt1",
+      "seed": 202611291159,
+      "config_sha256": "62c4ab9c39f652c4f1462106bc414a9463e5ac055e18092219ca465444fc95f2"
+    },
+    {
+      "key": "arena_default_160_C2_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_160_C2_+0_attempt1",
+      "seed": 202611291160,
+      "config_sha256": "974e16d4cbe7682972d298ec74ad4c74ebf82bda5ab40b4bcc8875bddf5a79f9"
+    },
+    {
+      "key": "arena_default_161_C2_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_161_C2_+10_attempt1",
+      "seed": 202611291161,
+      "config_sha256": "bedd14f339bf9f7e97f984807c98630f459b830bdffca58ba4a48e9038ec8bda"
+    },
+    {
+      "key": "arena_default_162_C2_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_162_C2_+20_attempt1",
+      "seed": 202611291162,
+      "config_sha256": "991972ab1b17f699e02e44dc42470abd69c71ae793f538b0aba7a02eb8f0b232"
+    },
+    {
+      "key": "arena_default_163_C2_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_163_C2_+30_attempt1",
+      "seed": 202611291163,
+      "config_sha256": "29daf445d233585e731c7cf085652bf4349dcfbb4e107195cd5c09bd48f9ecb2"
+    },
+    {
+      "key": "arena_default_164_C2_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_164_C2_+0_attempt1",
+      "seed": 202611291164,
+      "config_sha256": "c4bd2774735b71fe30c49701b51f938f8321db1f8ab4da938bc11fbd555b894a"
+    },
+    {
+      "key": "arena_default_165_C2_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_165_C2_+10_attempt1",
+      "seed": 202611291165,
+      "config_sha256": "32e3e39f7ac2f929d1e8ef11183f26055f0288b2f3ad8a61d43f474479270569"
+    },
+    {
+      "key": "arena_default_166_C2_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_166_C2_+20_attempt1",
+      "seed": 202611291166,
+      "config_sha256": "df942d29ae8df0487fcdecea7e1fd13976060b4244fd731de3fd56e64e062baf"
+    },
+    {
+      "key": "arena_default_167_C2_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_167_C2_+30_attempt1",
+      "seed": 202611291167,
+      "config_sha256": "a7bdfb58904c76c55780644b6794bac6e3ea6e2ee3f49aa1be001b2150cefbf4"
+    },
+    {
+      "key": "arena_default_168_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_168_D_+0_attempt1",
+      "seed": 202611291168,
+      "config_sha256": "dc88514f6176b362652c79464accffc76ee903ac22b06c797cd4a02676de5406"
+    },
+    {
+      "key": "arena_default_169_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_169_D_+10_attempt1",
+      "seed": 202611291169,
+      "config_sha256": "1616c58d8ea3cc9e0d999468f3736b08f30433c71dbc3e9d34f328d5aad384f0"
+    },
+    {
+      "key": "arena_default_170_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_170_D_+20_attempt1",
+      "seed": 202611291170,
+      "config_sha256": "36305c78a73051a0fdf5230f3595bb4afbe9afcc486e29ea15a6f40149bd4852"
+    },
+    {
+      "key": "arena_default_171_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_171_D_+0_attempt1",
+      "seed": 202611291171,
+      "config_sha256": "48d18204c2682f1bc1de64e3b9619f85f86264cd51b9323540a84ea05a082009"
+    },
+    {
+      "key": "arena_default_172_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_172_D_+10_attempt1",
+      "seed": 202611291172,
+      "config_sha256": "8a22face3fad63dfe228f6fd4beecc28bdf6acfb66f5d5f13ec159eb6a84e064"
+    },
+    {
+      "key": "arena_default_173_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_173_D_+20_attempt1",
+      "seed": 202611291173,
+      "config_sha256": "ea97f0abbdf231864fd4617f845b6112cbdf04d60fbba48cb8585025179e1b8b"
+    },
+    {
+      "key": "arena_default_174_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_174_D_+0_attempt1",
+      "seed": 202611291174,
+      "config_sha256": "723b380c63045e35c93a4c373e4ec3a813148474542dc0a8e01a53ac4bcff989"
+    },
+    {
+      "key": "arena_default_175_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_175_D_+10_attempt1",
+      "seed": 202611291175,
+      "config_sha256": "5eb67f70700d5aa0bcc68a04669a2374b732c3040bb2f66e9c7b346b89d4301c"
+    },
+    {
+      "key": "arena_default_176_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_176_D_+20_attempt1",
+      "seed": 202611291176,
+      "config_sha256": "412cf21d78c9b26ec9bc688e75545367b968653ad81777192095013ff1224817"
+    },
+    {
+      "key": "arena_default_177_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_177_D_+0_attempt1",
+      "seed": 202611291177,
+      "config_sha256": "4047d35fda942b5c1945695a5e6e0f42a08d5cfc0a37b0764adcf6143ddc282e"
+    },
+    {
+      "key": "arena_default_178_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_178_D_+10_attempt1",
+      "seed": 202611291178,
+      "config_sha256": "1e870531b910da779aec9d76ff892a60b449f8aba29cff962cf8763acafc83c3"
+    },
+    {
+      "key": "arena_default_179_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_179_D_+20_attempt1",
+      "seed": 202611291179,
+      "config_sha256": "0087e3098702660a63e4e74dd9e20a22957c1279905cd0b25f1b7f3511bcfae2"
+    },
+    {
+      "key": "arena_default_180_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_180_D_+0_attempt1",
+      "seed": 202611291180,
+      "config_sha256": "f50f0efb9693da66f7214e924301ee147f6de7e69cbd3f06e9cf7a0548449012"
+    },
+    {
+      "key": "arena_default_181_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_181_D_+10_attempt1",
+      "seed": 202611291181,
+      "config_sha256": "ff0d50b7b54649422eb2ce5a236aa88932c09762a5957ea75e05945b10e0eed3"
+    },
+    {
+      "key": "arena_default_182_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_182_D_+20_attempt1",
+      "seed": 202611291182,
+      "config_sha256": "20404cb3e75fa502261b4ba295eef72ebbfca7aff92cb1d1a79db830c85c284f"
+    },
+    {
+      "key": "arena_default_183_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_183_D_+0_attempt1",
+      "seed": 202611291183,
+      "config_sha256": "fa4bef2c26726343e1d2e82c1ea22ca0b9e874e3ec576937f6ed46806b24850f"
+    },
+    {
+      "key": "arena_default_184_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_184_D_+10_attempt1",
+      "seed": 202611291184,
+      "config_sha256": "a1c50e5745f7e64572336721fed95cccaf07c5d0357cddec5ce73040cf420b01"
+    },
+    {
+      "key": "arena_default_185_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_185_D_+20_attempt1",
+      "seed": 202611291185,
+      "config_sha256": "c8142738351f1d2d01f4953495e98f2a95ded533dd6c2146617d2dd92675ed97"
+    },
+    {
+      "key": "arena_default_186_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_186_D_+0_attempt1",
+      "seed": 202611291186,
+      "config_sha256": "1821487548c1904e33314b4924404a5b117064e58eb99d5824721febe90355c2"
+    },
+    {
+      "key": "arena_default_187_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_187_D_+10_attempt1",
+      "seed": 202611291187,
+      "config_sha256": "682a35c66c2a285e87b25e71f49a64371efa4f652f71cc6ee99dee513549b1d5"
+    },
+    {
+      "key": "arena_default_188_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_188_D_+20_attempt1",
+      "seed": 202611291188,
+      "config_sha256": "b43cb98c74a833fba5ab758852b495c6cd67d6dc52a7758eb35383ef2098bcff"
+    },
+    {
+      "key": "arena_default_189_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_189_D_+0_attempt1",
+      "seed": 202611291189,
+      "config_sha256": "a834ea9a734a71b35a01edc9e09a262c108a8902f99dadd5ca16025d97d204cf"
+    },
+    {
+      "key": "arena_default_190_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_190_D_+10_attempt1",
+      "seed": 202611291190,
+      "config_sha256": "12462ceb70eac01914cfa3da9996977e32c9b73ee532a627b66f4fd99959fdf5"
+    },
+    {
+      "key": "arena_default_191_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_191_D_+20_attempt1",
+      "seed": 202611291191,
+      "config_sha256": "4a6127b3ef791a8f0f871b6eb7c505b053f1c1a222f1aa06fe54d566e41e90dd"
+    },
+    {
+      "key": "arena_default_192_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_192_D_+0_attempt1",
+      "seed": 202611291192,
+      "config_sha256": "323a2742a829801a48d6357383f743f15c49214c6cc5b132c55b7c548f898600"
+    },
+    {
+      "key": "arena_default_193_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_193_D_+10_attempt1",
+      "seed": 202611291193,
+      "config_sha256": "5022df640589ef1c0870b2872dd55e2e36222bca3c1e39b2cfcbc52e6757ecdc"
+    },
+    {
+      "key": "arena_default_194_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/arena_default_194_D_+20_attempt1",
+      "seed": 202611291194,
+      "config_sha256": "41d2fb2c6bf93c1d82f2c095faa1a03d70502527a6036a185f18a27df77b0a6a"
+    },
+    {
+      "key": "training_scale_000_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_000_A_-10_attempt1",
+      "seed": 202611291000,
+      "config_sha256": "52cbfcf145ebdfadd5a3bd8bc05e081c7e40a8b6dd4cc90b5eea6500283f5305"
+    },
+    {
+      "key": "training_scale_001_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_001_A_+0_attempt1",
+      "seed": 202611291001,
+      "config_sha256": "1aa6aeff3da2d0a928619b387f5065f5cf93b43ab2b68c38185a52a99367124a"
+    },
+    {
+      "key": "training_scale_002_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_002_A_+10_attempt1",
+      "seed": 202611291002,
+      "config_sha256": "b4313d755b76509cc89f11ef1a1bfdfed2fda378f25cc56f7fd16633abeec17b"
+    },
+    {
+      "key": "training_scale_003_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_003_A_+20_attempt1",
+      "seed": 202611291003,
+      "config_sha256": "36d0b621a3c5039e082a5e3f3f54bbd249f03f73dbaa0a804aa88d1a37806f31"
+    },
+    {
+      "key": "training_scale_004_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_004_A_-10_attempt1",
+      "seed": 202611291004,
+      "config_sha256": "0b1bc839d71c9a86306e89ab13242b93eb02957d2e2b8762374cf8160c5e7999"
+    },
+    {
+      "key": "training_scale_005_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_005_A_+0_attempt1",
+      "seed": 202611291005,
+      "config_sha256": "7b263ead0548e22e963eee1edfd95b645c70d64de0bb43a86d679afb79806dfe"
+    },
+    {
+      "key": "training_scale_006_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_006_A_+10_attempt1",
+      "seed": 202611291006,
+      "config_sha256": "48cfbad8b8f34442620fc2966aff3a15d0543f56ebfcc661579e891a3ceff619"
+    },
+    {
+      "key": "training_scale_007_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_007_A_+20_attempt1",
+      "seed": 202611291007,
+      "config_sha256": "3f336be2cc9f3e19242e2601d08168ba01a0a5a13c63a600f3ff269065a01ec2"
+    },
+    {
+      "key": "training_scale_008_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_008_A_-10_attempt1",
+      "seed": 202611291008,
+      "config_sha256": "261f497e5c9bf43242236a3a38b42bb67b68f3302ac1bd072cea5d4ef4d9e09d"
+    },
+    {
+      "key": "training_scale_009_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_009_A_+0_attempt1",
+      "seed": 202611291009,
+      "config_sha256": "701050490702d5cb3440f987bcf00d1eeff4907534fad1a30d4a351427dab61d"
+    },
+    {
+      "key": "training_scale_010_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_010_A_+10_attempt1",
+      "seed": 202611291010,
+      "config_sha256": "25c712d18c909be62f60717ffa65326ba6cfdbfb4c662fd81fa784272f0a1766"
+    },
+    {
+      "key": "training_scale_011_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_011_A_+20_attempt1",
+      "seed": 202611291011,
+      "config_sha256": "607366ab3969b7e6eca1cb0686c842f244a4999f2217b939760f896ff1283405"
+    },
+    {
+      "key": "training_scale_012_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_012_A_-10_attempt1",
+      "seed": 202611291012,
+      "config_sha256": "b489b83ebf77fa7b298d0cf778b5a8dfd19af93fa4e0f50e928abd3aef6bd095"
+    },
+    {
+      "key": "training_scale_013_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_013_A_+0_attempt1",
+      "seed": 202611291013,
+      "config_sha256": "88691de716838b8d6d2cab4599b85b5c754648052a3a9c0a389d1f1df0267d27"
+    },
+    {
+      "key": "training_scale_014_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_014_A_+10_attempt1",
+      "seed": 202611291014,
+      "config_sha256": "cfa3eded7fd0ffbf6718f6c0eb74384a0f3e1cbf375a9ed6bd1c2bfac78b9edd"
+    },
+    {
+      "key": "training_scale_015_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_015_A_+20_attempt1",
+      "seed": 202611291015,
+      "config_sha256": "c651bb4ca1757d8cad5236e58ce51d03156feabd34bb13e60bc9445dc22f0b35"
+    },
+    {
+      "key": "training_scale_016_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_016_A_-10_attempt1",
+      "seed": 202611291016,
+      "config_sha256": "1dab533a49aca836e2b4f4c2d19dd6079da412ca6785af9ef38210f47a25bea7"
+    },
+    {
+      "key": "training_scale_017_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_017_A_+0_attempt1",
+      "seed": 202611291017,
+      "config_sha256": "147d27ce2de1ad6c38ae4ab16cf254839384e4065e78e6b29b4bf21cd6b3889c"
+    },
+    {
+      "key": "training_scale_018_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_018_A_+10_attempt1",
+      "seed": 202611291018,
+      "config_sha256": "d8a5d962f95acc7ecf7b50dc2a93c238d47752ebba19e91ea7ba00e715823530"
+    },
+    {
+      "key": "training_scale_019_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_019_A_+20_attempt1",
+      "seed": 202611291019,
+      "config_sha256": "50c50b433af0f7c7f19ef7c56a5462f4e180960dcdc926e64bc0bf4ee5a8d921"
+    },
+    {
+      "key": "training_scale_020_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_020_A_-10_attempt1",
+      "seed": 202611291020,
+      "config_sha256": "3ff4adffb99f969a3380ca8e1d3ca2abf63c846d5fd812b8ebcef5a14bc01299"
+    },
+    {
+      "key": "training_scale_021_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_021_A_+0_attempt1",
+      "seed": 202611291021,
+      "config_sha256": "29711a7f7007ed4c59f911f68a52deaa4148365eff9e22f0c4affe37c79fea69"
+    },
+    {
+      "key": "training_scale_022_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_022_A_+10_attempt1",
+      "seed": 202611291022,
+      "config_sha256": "4987cc922db0bb182d1bce62cf7807183717169be052c97d9a7a19955401e41f"
+    },
+    {
+      "key": "training_scale_023_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_023_A_+20_attempt1",
+      "seed": 202611291023,
+      "config_sha256": "ed25a9decfc513efed9040ad93a23ec4cb678851d76512497d6cf2274717bf4d"
+    },
+    {
+      "key": "training_scale_024_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_024_A_-10_attempt1",
+      "seed": 202611291024,
+      "config_sha256": "a314267837ad859806530ce6ad9ce38c77ba3b6eed30d1d5c09783eda83e7891"
+    },
+    {
+      "key": "training_scale_025_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_025_A_+0_attempt1",
+      "seed": 202611291025,
+      "config_sha256": "aea068d76caf6b86887c58d3e53de9b0933397e70a2ffba78ac092091c83d136"
+    },
+    {
+      "key": "training_scale_026_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_026_A_+10_attempt1",
+      "seed": 202611291026,
+      "config_sha256": "98cd434922e052fef0f4b5d14746a45fc900f23f28163b3482c37855ba227781"
+    },
+    {
+      "key": "training_scale_027_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_027_A_+20_attempt1",
+      "seed": 202611291027,
+      "config_sha256": "c2b46a29ebf00ac2d88fd322e7b49c07d5fd7092b4004d4967f546456f89b2c3"
+    },
+    {
+      "key": "training_scale_028_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_028_A_-10_attempt1",
+      "seed": 202611291028,
+      "config_sha256": "63bb782780749bf394560fb3aac384894636f7935fc77250cdb4b8dbf9c6cfee"
+    },
+    {
+      "key": "training_scale_029_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_029_A_+0_attempt1",
+      "seed": 202611291029,
+      "config_sha256": "8cfd40049ad7e7e39a94dbb235dc866634cc8f77ca2edbfb7e5e543f10c032eb"
+    },
+    {
+      "key": "training_scale_030_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_030_A_+10_attempt1",
+      "seed": 202611291030,
+      "config_sha256": "e1a5249b05fa4fa9d954e64911124668300ae2ecb2d601f83b1a9df1bbb16a7c"
+    },
+    {
+      "key": "training_scale_031_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_031_A_+20_attempt1",
+      "seed": 202611291031,
+      "config_sha256": "d5580f4450f039ff428479e8c1094ffc7c95f38a500ef79451164f94156eaa45"
+    },
+    {
+      "key": "training_scale_032_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_032_A_-10_attempt1",
+      "seed": 202611291032,
+      "config_sha256": "3c2ce4b699db2601ad21021c7f49d61e08352efd4d1f58257f4a3bfe3600d800"
+    },
+    {
+      "key": "training_scale_033_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_033_A_+0_attempt1",
+      "seed": 202611291033,
+      "config_sha256": "3afb63798b36410f5dee6793ac613ace68d5a72663c8d55d2b39a557c2864cea"
+    },
+    {
+      "key": "training_scale_034_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_034_A_+10_attempt1",
+      "seed": 202611291034,
+      "config_sha256": "abf02e90df716895789a83de5c3ead56cebcf6b06914c7dd451050a31810237d"
+    },
+    {
+      "key": "training_scale_035_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_035_A_+20_attempt1",
+      "seed": 202611291035,
+      "config_sha256": "2c8f80f75b291df600ace5b11327da14331b649e2d738d9874cc12a035bc7601"
+    },
+    {
+      "key": "training_scale_036_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_036_A_-10_attempt1",
+      "seed": 202611291036,
+      "config_sha256": "23772408bd9461d9d61bffb6bfdfc80963b6e491acd66fc01cfdcf9f3a5c2f05"
+    },
+    {
+      "key": "training_scale_037_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_037_A_+0_attempt1",
+      "seed": 202611291037,
+      "config_sha256": "17b9f2a3683d8f16baff14305d770ab6629ff9df48fb70b22de389b15e37aa57"
+    },
+    {
+      "key": "training_scale_038_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_038_A_+10_attempt1",
+      "seed": 202611291038,
+      "config_sha256": "183cc6e7a7bab5ba01fdaab0f601c15c61b166932882174bb638f6a5a7a9a555"
+    },
+    {
+      "key": "training_scale_039_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_039_A_+20_attempt1",
+      "seed": 202611291039,
+      "config_sha256": "5725a25fda8744d56d72117fd122dfd6746846c0ed969f0956483086b9b2530f"
+    },
+    {
+      "key": "training_scale_040_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_040_A_-10_attempt1",
+      "seed": 202611291040,
+      "config_sha256": "1900a624a95309270256d566f37d6dbfec895a9044e0fd79c6f28b377a4311e7"
+    },
+    {
+      "key": "training_scale_041_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_041_A_+0_attempt1",
+      "seed": 202611291041,
+      "config_sha256": "5b50ae2f0286e42515a32fed3ff2783ffd1063db88c734d532a73ae583fbeae1"
+    },
+    {
+      "key": "training_scale_042_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_042_A_+10_attempt1",
+      "seed": 202611291042,
+      "config_sha256": "bde197841f1b6acf68e019b43a4b875d8d25deb633193a15a9c56e03aa66ddad"
+    },
+    {
+      "key": "training_scale_043_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_043_A_+20_attempt1",
+      "seed": 202611291043,
+      "config_sha256": "e78dc2618aa89b331109a3eb08fbad84504019e239e4ddb0342344275bb61cbf"
+    },
+    {
+      "key": "training_scale_044_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_044_A_-10_attempt1",
+      "seed": 202611291044,
+      "config_sha256": "b0de35381463eadb7488253ca40921e714ce474db95bab36334d4697e9ec44da"
+    },
+    {
+      "key": "training_scale_045_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_045_A_+0_attempt1",
+      "seed": 202611291045,
+      "config_sha256": "992291d661563430adeabef1d9e66befe509bd60eaaeae4c370e371039dc6575"
+    },
+    {
+      "key": "training_scale_046_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_046_A_+10_attempt1",
+      "seed": 202611291046,
+      "config_sha256": "aa7592fca5eeee716ddc74fd9854e2a61debfcf2d0c60440a669313fc5925df2"
+    },
+    {
+      "key": "training_scale_047_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_047_A_+20_attempt1",
+      "seed": 202611291047,
+      "config_sha256": "82e389684a121a6ded52121e8554ad742ab6d3505fda29149d0602eb4f09d2e4"
+    },
+    {
+      "key": "training_scale_048_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_048_A_-10_attempt1",
+      "seed": 202611291048,
+      "config_sha256": "89046443dbf3f194443c70c2afdc79b6b2babae58b4af75ab14ce332c5f9f9e1"
+    },
+    {
+      "key": "training_scale_049_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_049_A_+0_attempt1",
+      "seed": 202611291049,
+      "config_sha256": "680d24e6006b4418edee0e8692debcd8b6abf8064e141727816035e11365035f"
+    },
+    {
+      "key": "training_scale_050_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_050_A_+10_attempt1",
+      "seed": 202611291050,
+      "config_sha256": "5855d0da24c426f65e271834fe1d8fdff4eacb2d7084ce162273e521227e7438"
+    },
+    {
+      "key": "training_scale_051_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_051_A_+20_attempt1",
+      "seed": 202611291051,
+      "config_sha256": "274ff64a9e8408b1b42ea6bc696b1643b903c877d3b00165c8464a56b053136e"
+    },
+    {
+      "key": "training_scale_052_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_052_A_-10_attempt1",
+      "seed": 202611291052,
+      "config_sha256": "67333defc8d053e4210ba85a78441213bbf52c87825a0bececfec10cade339e5"
+    },
+    {
+      "key": "training_scale_053_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_053_A_+0_attempt1",
+      "seed": 202611291053,
+      "config_sha256": "b016b8133eb13ff0245a7180f217a30b3a49840549ce7a79a4dea502450099b6"
+    },
+    {
+      "key": "training_scale_054_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_054_A_+10_attempt1",
+      "seed": 202611291054,
+      "config_sha256": "531fb571fe9f8b47111aa07040ff1653235fa4e713bc8d0eed99acca0eb3643b"
+    },
+    {
+      "key": "training_scale_055_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_055_A_+20_attempt1",
+      "seed": 202611291055,
+      "config_sha256": "416e9831d68d963b9bf984afd71eea070f4f03528c0a0353ac53608410b04e66"
+    },
+    {
+      "key": "training_scale_056_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_056_A_-10_attempt1",
+      "seed": 202611291056,
+      "config_sha256": "717285e059db3b22faf0f66db625eee922df0e1b701ec5e7a75c5d5c494af1df"
+    },
+    {
+      "key": "training_scale_057_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_057_A_+0_attempt1",
+      "seed": 202611291057,
+      "config_sha256": "d4d300037bee8ca58d653f897964454d7f1a2ee1c25b86e0edd9ddba31ffa9dc"
+    },
+    {
+      "key": "training_scale_058_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_058_A_+10_attempt1",
+      "seed": 202611291058,
+      "config_sha256": "288469f9fded5e5885d1ae79cd7112912a9e71a04a7562a558dfc68c83902ba0"
+    },
+    {
+      "key": "training_scale_059_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_059_A_+20_attempt1",
+      "seed": 202611291059,
+      "config_sha256": "00fb38ce4b084cabe543b563eab76e1e460bc2c630d0e9bb915c5e3deae1466a"
+    },
+    {
+      "key": "training_scale_060_A_-10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_060_A_-10_attempt1",
+      "seed": 202611291060,
+      "config_sha256": "5422339baa6403560e9ebbcd60060cea936ce4b1b77fe368e41704d0d59702bf"
+    },
+    {
+      "key": "training_scale_061_A_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_061_A_+0_attempt1",
+      "seed": 202611291061,
+      "config_sha256": "c30a76b66ef0fdaeb816f6c40d0ba38aa9b1b4187709f5a666f65f97a203101e"
+    },
+    {
+      "key": "training_scale_062_A_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_062_A_+10_attempt1",
+      "seed": 202611291062,
+      "config_sha256": "22da08045c1b4f536ccb4317c082c9e37140f57150751f5219c5ea82f1db110c"
+    },
+    {
+      "key": "training_scale_063_A_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_063_A_+20_attempt1",
+      "seed": 202611291063,
+      "config_sha256": "845bd92ec31986d766d14e6ebda9a33c390850544366cdf0f3a8f844ad4d9a0b"
+    },
+    {
+      "key": "training_scale_064_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_064_B_-5_attempt1",
+      "seed": 202611291064,
+      "config_sha256": "a52fea64bdc8088545dba50d7ace5fc72123bac371e08a37d29fdb5512ae7334"
+    },
+    {
+      "key": "training_scale_065_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_065_B_+5_attempt1",
+      "seed": 202611291065,
+      "config_sha256": "1ebbf950a04bc258828340134b8cef3eb06ef4f872b11a227d7d64df65f774df"
+    },
+    {
+      "key": "training_scale_066_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_066_B_+15_attempt1",
+      "seed": 202611291066,
+      "config_sha256": "77404005b8eccde63681ea2283d2ccc0149584d88bd3df2cda5b0ae774876883"
+    },
+    {
+      "key": "training_scale_067_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_067_B_+25_attempt1",
+      "seed": 202611291067,
+      "config_sha256": "f57eb4258ff24545c6169518e0acf90fa98eece3bdb20c8700fa2793aa478943"
+    },
+    {
+      "key": "training_scale_068_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_068_B_-5_attempt1",
+      "seed": 202611291068,
+      "config_sha256": "3e63b6e3e6ebb9bbeffe8a04d2629f7d80fda96aec3594b857f8268f53524da2"
+    },
+    {
+      "key": "training_scale_069_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_069_B_+5_attempt1",
+      "seed": 202611291069,
+      "config_sha256": "d48c59acc682f824d109841531c76e426428081f3a3a81894dc33bcf766ab883"
+    },
+    {
+      "key": "training_scale_070_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_070_B_+15_attempt1",
+      "seed": 202611291070,
+      "config_sha256": "8388f634184f18ff985acbd7fb67077c1d3890a46c0ba76fa01e80412c25cca5"
+    },
+    {
+      "key": "training_scale_071_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_071_B_+25_attempt1",
+      "seed": 202611291071,
+      "config_sha256": "607b55e44bf79ad0694fc0049948caf2c5ad06cd344872ba6211f5f591decddb"
+    },
+    {
+      "key": "training_scale_072_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_072_B_-5_attempt1",
+      "seed": 202611291072,
+      "config_sha256": "8c6cc7c238dd4f692bb4c2baa347899c89741992107a04046973edd07c297dbf"
+    },
+    {
+      "key": "training_scale_073_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_073_B_+5_attempt1",
+      "seed": 202611291073,
+      "config_sha256": "222eb2a5c2599d26709cca869b767764c6dd6b824e0941942dd4b17e797a921b"
+    },
+    {
+      "key": "training_scale_074_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_074_B_+15_attempt1",
+      "seed": 202611291074,
+      "config_sha256": "d25a4455adfdfe1bbf7d165a40a153fe01b609deec552b6215e80b63cc2a2766"
+    },
+    {
+      "key": "training_scale_075_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_075_B_+25_attempt1",
+      "seed": 202611291075,
+      "config_sha256": "3b91e4a6c434012243022e14514a3ef45fd4408b00958247e1795accb2e30181"
+    },
+    {
+      "key": "training_scale_076_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_076_B_-5_attempt1",
+      "seed": 202611291076,
+      "config_sha256": "b2ae4ea23836231ba1030e78c6bb1690cdf80f8a6a7c6e6973f2a343f72becaf"
+    },
+    {
+      "key": "training_scale_077_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_077_B_+5_attempt1",
+      "seed": 202611291077,
+      "config_sha256": "584e7cfa79606b9bb2565c7d6c394b1ac7630c9d2dbf895317913867bc52ff93"
+    },
+    {
+      "key": "training_scale_078_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_078_B_+15_attempt1",
+      "seed": 202611291078,
+      "config_sha256": "f51cd2a0fac7071f747aefee47f316957aae34f4ed50f4790f381b6d29290745"
+    },
+    {
+      "key": "training_scale_079_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_079_B_+25_attempt1",
+      "seed": 202611291079,
+      "config_sha256": "c23d055642f8f1813bc1d9805018cf6a0ddc08d810bc505197b6801928a823e8"
+    },
+    {
+      "key": "training_scale_080_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_080_B_-5_attempt1",
+      "seed": 202611291080,
+      "config_sha256": "0b7955fa624f11f403f80d9b8b54c7be108ecdd73a8f71d6ab0af1129c66b6aa"
+    },
+    {
+      "key": "training_scale_081_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_081_B_+5_attempt1",
+      "seed": 202611291081,
+      "config_sha256": "8462df8f68350b65feae465e3a9c4535458ed24d71d2b669133c3bcb5210fce3"
+    },
+    {
+      "key": "training_scale_082_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_082_B_+15_attempt1",
+      "seed": 202611291082,
+      "config_sha256": "a4a684183464d6b8c80bda290d3f028329964755b6b824b448d0c80f6058c3b4"
+    },
+    {
+      "key": "training_scale_083_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_083_B_+25_attempt1",
+      "seed": 202611291083,
+      "config_sha256": "40f41c5b4d6d8f28dccc0c247c00b20e391ea5edf7437cbdbbf8fadbc52127fd"
+    },
+    {
+      "key": "training_scale_084_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_084_B_-5_attempt1",
+      "seed": 202611291084,
+      "config_sha256": "880d5612057d450e785024eea0105ae4f41e32789b8f56ba60d8736dae875653"
+    },
+    {
+      "key": "training_scale_085_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_085_B_+5_attempt1",
+      "seed": 202611291085,
+      "config_sha256": "f53df5fdcb89b00313075c642d8fce07e3fa22acc80b71d44ff7a1f4cdcfa47b"
+    },
+    {
+      "key": "training_scale_086_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_086_B_+15_attempt1",
+      "seed": 202611291086,
+      "config_sha256": "533862d62a237de4db325f3d56d5623843853cd02c2f9b666cfb686443a445b4"
+    },
+    {
+      "key": "training_scale_087_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_087_B_+25_attempt1",
+      "seed": 202611291087,
+      "config_sha256": "de493414c5efef8936a844f6ac7a3ded78e05929a543c1e515d1c53d50aa3806"
+    },
+    {
+      "key": "training_scale_088_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_088_B_-5_attempt1",
+      "seed": 202611291088,
+      "config_sha256": "11368a529006e7a1ffb1e06c60c94929a4db66a3320b18d3cf75a5f5f8f886d8"
+    },
+    {
+      "key": "training_scale_089_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_089_B_+5_attempt1",
+      "seed": 202611291089,
+      "config_sha256": "7041b80e8b80e52977458aee5795ec4de48ca0a3452cf9792da5e2040fb75ebd"
+    },
+    {
+      "key": "training_scale_090_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_090_B_+15_attempt1",
+      "seed": 202611291090,
+      "config_sha256": "57087b5f3336d2b7dc7897132746fb56d2dedb8eedac95fcc2426a5d708d4f6d"
+    },
+    {
+      "key": "training_scale_091_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_091_B_+25_attempt1",
+      "seed": 202611291091,
+      "config_sha256": "45d5d120c93b48584108ea98792802b18c49d3aa35eb433db4f2cbf463c0b36f"
+    },
+    {
+      "key": "training_scale_092_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_092_B_-5_attempt1",
+      "seed": 202611291092,
+      "config_sha256": "7d1a141c42b85dc6ccf833e7cecf375e78f119ee6335f6b4fce7da9b6ac81c88"
+    },
+    {
+      "key": "training_scale_093_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_093_B_+5_attempt1",
+      "seed": 202611291093,
+      "config_sha256": "e6172c5555d8e36d91ce2357564d312c54795161a3be7c0ad20e05c14514030a"
+    },
+    {
+      "key": "training_scale_094_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_094_B_+15_attempt1",
+      "seed": 202611291094,
+      "config_sha256": "23442334935a4ee4db800e6fcf17adf0214df536a9cf1e680ccc9390b10c0b37"
+    },
+    {
+      "key": "training_scale_095_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_095_B_+25_attempt1",
+      "seed": 202611291095,
+      "config_sha256": "14f5459885a5f3f75cdb2af104e3a8ecb95c2209c82ea9cc8df31e8afc0e12e2"
+    },
+    {
+      "key": "training_scale_096_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_096_B_-5_attempt1",
+      "seed": 202611291096,
+      "config_sha256": "ce226bc76a4dec780c723995313c4d9d540004ab8e4ec0846eb46b274ab75e15"
+    },
+    {
+      "key": "training_scale_097_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_097_B_+5_attempt1",
+      "seed": 202611291097,
+      "config_sha256": "4c57451c619ef7a4927d338dcd95ad65b21e0824658b3abe3f65a2cea2fa4847"
+    },
+    {
+      "key": "training_scale_098_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_098_B_+15_attempt1",
+      "seed": 202611291098,
+      "config_sha256": "0f9d882cf0ca1cb51b3b71219800e9b466f05dfb4947ea5a5d9f8b9ee65416cd"
+    },
+    {
+      "key": "training_scale_099_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_099_B_+25_attempt1",
+      "seed": 202611291099,
+      "config_sha256": "cc15438bcf83cf0e680e14f72900a01cfdced1d7164d27fdb753358299823ea5"
+    },
+    {
+      "key": "training_scale_100_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_100_B_-5_attempt1",
+      "seed": 202611291100,
+      "config_sha256": "20e6b942b454d8d8525f7ab7139df7c0b84cad356a0dafc70cdf4b14c88e459d"
+    },
+    {
+      "key": "training_scale_101_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_101_B_+5_attempt1",
+      "seed": 202611291101,
+      "config_sha256": "26c4e204aff2256e00d689232b78f198518988e090d097ee4ab12ca98b052d81"
+    },
+    {
+      "key": "training_scale_102_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_102_B_+15_attempt1",
+      "seed": 202611291102,
+      "config_sha256": "f6ea6cc5490e06326fc4772bce99437993ed4fb3dd4cbc6d18a489c5e734b068"
+    },
+    {
+      "key": "training_scale_103_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_103_B_+25_attempt1",
+      "seed": 202611291103,
+      "config_sha256": "7884b92494d260e24d51f1d10a807432640afb7fccb8868e695f9a6a95df5dbc"
+    },
+    {
+      "key": "training_scale_104_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_104_B_-5_attempt1",
+      "seed": 202611291104,
+      "config_sha256": "7f56b047836dfba3e80c6f37b601132951fb585a93846be3183f04fa2cb3d60f"
+    },
+    {
+      "key": "training_scale_105_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_105_B_+5_attempt1",
+      "seed": 202611291105,
+      "config_sha256": "ed8dadca66a02339469feba5e2f500d1dfb3dd68014720589e39ef982d77510d"
+    },
+    {
+      "key": "training_scale_106_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_106_B_+15_attempt1",
+      "seed": 202611291106,
+      "config_sha256": "86d3e270196063481a37085d18842c89c2544d89ed2826ce09a6ae6462b15c75"
+    },
+    {
+      "key": "training_scale_107_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_107_B_+25_attempt1",
+      "seed": 202611291107,
+      "config_sha256": "a8ea486b4f8e6b32588f7a59fcc84b1effe8d6e5f615e2c10dd89954940db4ad"
+    },
+    {
+      "key": "training_scale_108_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_108_B_-5_attempt1",
+      "seed": 202611291108,
+      "config_sha256": "73ce9a45a7ce72e70f1132433594febfd1eed6114580401b6eb1a95f93984ed8"
+    },
+    {
+      "key": "training_scale_109_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_109_B_+5_attempt1",
+      "seed": 202611291109,
+      "config_sha256": "3e0329ed4cbc0ae4f47a78f0c1dc844e44a0a0bb882b6458a6d64ee368cf1885"
+    },
+    {
+      "key": "training_scale_110_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_110_B_+15_attempt1",
+      "seed": 202611291110,
+      "config_sha256": "de2e6b4820d8a65e81b493ac287d2d79607f4554d84aec08601f47e2101532ba"
+    },
+    {
+      "key": "training_scale_111_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_111_B_+25_attempt1",
+      "seed": 202611291111,
+      "config_sha256": "0dcd94aff12f4c41c2f70e5175c7cc1cbf55eac93fa6372926921db56ed33041"
+    },
+    {
+      "key": "training_scale_112_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_112_B_-5_attempt1",
+      "seed": 202611291112,
+      "config_sha256": "ea9240abec3deb6d10621a78299d1cb93b9140e68cc9a5f06b86d974cd0e6b5d"
+    },
+    {
+      "key": "training_scale_113_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_113_B_+5_attempt1",
+      "seed": 202611291113,
+      "config_sha256": "13c87a25c9671c050acea8e76857b6fad8dbe931814ba7ec4e5ecbfc815ecbc6"
+    },
+    {
+      "key": "training_scale_114_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_114_B_+15_attempt1",
+      "seed": 202611291114,
+      "config_sha256": "48a99398b39e91d0ce02866e3c80e8d139067584b5c679087ba3895b770f2960"
+    },
+    {
+      "key": "training_scale_115_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_115_B_+25_attempt1",
+      "seed": 202611291115,
+      "config_sha256": "3e946a4a49437174de38f848d9ee7f62467ea419253fd142d72cf20c131b392d"
+    },
+    {
+      "key": "training_scale_116_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_116_B_-5_attempt1",
+      "seed": 202611291116,
+      "config_sha256": "e31c384eca61362af90b3166fcc2c473d0f48c7661602e5d82d92dcfa016739e"
+    },
+    {
+      "key": "training_scale_117_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_117_B_+5_attempt1",
+      "seed": 202611291117,
+      "config_sha256": "82a733442f504e73a3b13e9fb68f3d76a2982e62721308cf0967af97ebce3ef7"
+    },
+    {
+      "key": "training_scale_118_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_118_B_+15_attempt1",
+      "seed": 202611291118,
+      "config_sha256": "4b8b26b043c5949c6373971df0f0a2ab84ab2421840199a19da56b29291e8279"
+    },
+    {
+      "key": "training_scale_119_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_119_B_+25_attempt1",
+      "seed": 202611291119,
+      "config_sha256": "70ebe6c46e4e1dc45546e3a7f637129415502db87945f762a902e9cdc85e5bd8"
+    },
+    {
+      "key": "training_scale_120_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_120_B_-5_attempt1",
+      "seed": 202611291120,
+      "config_sha256": "7e7f5b708f9af9c783019b3eb6aee710739afcd4d4c6ae173c7b4ef97d01e4d1"
+    },
+    {
+      "key": "training_scale_121_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_121_B_+5_attempt1",
+      "seed": 202611291121,
+      "config_sha256": "7cff463049ddceb282b8c4cea7ecd4310af5133880bb2cfd8a96346ee8c7bf2a"
+    },
+    {
+      "key": "training_scale_122_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_122_B_+15_attempt1",
+      "seed": 202611291122,
+      "config_sha256": "2116af07d602e5603d97942e744f1e1c60ffcb9c50ff57b41467c332cfbd4695"
+    },
+    {
+      "key": "training_scale_123_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_123_B_+25_attempt1",
+      "seed": 202611291123,
+      "config_sha256": "746b180dfefdd6f8e66a509f13655320499228e7486db021261566e2d931faaf"
+    },
+    {
+      "key": "training_scale_124_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_124_B_-5_attempt1",
+      "seed": 202611291124,
+      "config_sha256": "b6acd7bef43bc9eab9c39774c3df781cc66b1ce3ccfec95d68a57019d078b219"
+    },
+    {
+      "key": "training_scale_125_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_125_B_+5_attempt1",
+      "seed": 202611291125,
+      "config_sha256": "a8de099a2efa6e20ffabc351c3f195c4a7fd8baf8bbd681f580d7b01432b1689"
+    },
+    {
+      "key": "training_scale_126_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_126_B_+15_attempt1",
+      "seed": 202611291126,
+      "config_sha256": "8978a6b22625403029d0dd9b719227fa7af49b1c5104aea71d316e645f21c2a1"
+    },
+    {
+      "key": "training_scale_127_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_127_B_+25_attempt1",
+      "seed": 202611291127,
+      "config_sha256": "8f98d55855e96167e174fd6a18bd81d6ff408792cd2717f8e9ae500461b5ed75"
+    },
+    {
+      "key": "training_scale_128_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_128_B_-5_attempt1",
+      "seed": 202611291128,
+      "config_sha256": "5a17632a1860800aeb0c1981b9b3aa401316443387e2ac0f9a1c2f510fc12d3e"
+    },
+    {
+      "key": "training_scale_129_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_129_B_+5_attempt1",
+      "seed": 202611291129,
+      "config_sha256": "28aae8bbd4f04eff5a1dffd6f6d2792e2ac7982602c846f6d15d785871cc4382"
+    },
+    {
+      "key": "training_scale_130_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_130_B_+15_attempt1",
+      "seed": 202611291130,
+      "config_sha256": "596b80e36f86938c5840ce3da7c8740847986cf4d270f3144d1209a8e74413af"
+    },
+    {
+      "key": "training_scale_131_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_131_B_+25_attempt1",
+      "seed": 202611291131,
+      "config_sha256": "7510f4b292f66f78e0bb748f6591e5467219f5cf26f68e5e7fde41890d466c57"
+    },
+    {
+      "key": "training_scale_132_B_-5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_132_B_-5_attempt1",
+      "seed": 202611291132,
+      "config_sha256": "c99fd5adcba9ce5db5aa2711b3d62d01d8caa5438aaf8797dab29cec1334cf2d"
+    },
+    {
+      "key": "training_scale_133_B_+5",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_133_B_+5_attempt1",
+      "seed": 202611291133,
+      "config_sha256": "45af898cae998288e85ca8367dcc8c4b58fb616e378e54386c3021c3acbbb037"
+    },
+    {
+      "key": "training_scale_134_B_+15",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_134_B_+15_attempt1",
+      "seed": 202611291134,
+      "config_sha256": "215896939779de5c6c1eb71c84b13b7bd54b5d3986502fab55e4026105ae7402"
+    },
+    {
+      "key": "training_scale_135_B_+25",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_135_B_+25_attempt1",
+      "seed": 202611291135,
+      "config_sha256": "3f3f2eb276b5ddcd2b54577a75920042fd0509e5af1f83540599d41af0975609"
+    },
+    {
+      "key": "training_scale_136_C1_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_136_C1_+10_attempt1",
+      "seed": 202611291136,
+      "config_sha256": "0ad15f502e9b0addaf7054f82c6552804cb3a3fe7c8b529512d8fabab8063120"
+    },
+    {
+      "key": "training_scale_137_C1_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_137_C1_+20_attempt1",
+      "seed": 202611291137,
+      "config_sha256": "9b00f118a3cad8f088adcb0d58a8323400a007906dda6bdfc1002cd20d69ea8b"
+    },
+    {
+      "key": "training_scale_138_C1_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_138_C1_+30_attempt1",
+      "seed": 202611291138,
+      "config_sha256": "6bee33d33743165c2c18fc80825e2ffd6bb075a09e9aab1c9c22f4f7ee2d5c4d"
+    },
+    {
+      "key": "training_scale_139_C1_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_139_C1_+10_attempt1",
+      "seed": 202611291139,
+      "config_sha256": "a00da67c54a20664029c971d6908efbc8c33f9b660656904a81d0f148c5b91fd"
+    },
+    {
+      "key": "training_scale_140_C1_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_140_C1_+20_attempt1",
+      "seed": 202611291140,
+      "config_sha256": "d772a44ed06b77223c48b379bb51db6c5e1b60ed2550dbafd17b6c022a7ec365"
+    },
+    {
+      "key": "training_scale_141_C1_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_141_C1_+30_attempt1",
+      "seed": 202611291141,
+      "config_sha256": "cf5a1a987c38996c93a1b9df45dee67f72981794f170e0425c11c6f94cd2851f"
+    },
+    {
+      "key": "training_scale_142_C1_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_142_C1_+10_attempt1",
+      "seed": 202611291142,
+      "config_sha256": "fda15cd936012e91a7a169d2e0e197a5e95522541644086e6a9b5ff3fd29e9ef"
+    },
+    {
+      "key": "training_scale_143_C1_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_143_C1_+20_attempt1",
+      "seed": 202611291143,
+      "config_sha256": "ce4e54175816fa42356c8147bb8332c77233b8c50eebbb3c06dac4bff58d2a35"
+    },
+    {
+      "key": "training_scale_144_C1_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_144_C1_+30_attempt1",
+      "seed": 202611291144,
+      "config_sha256": "42cfefc410d7f4bee64137dada7a0b6097e4758e5be0d029f6d357d7fdcd8be8"
+    },
+    {
+      "key": "training_scale_145_C1_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_145_C1_+10_attempt1",
+      "seed": 202611291145,
+      "config_sha256": "b402a2e523f73aad6974e9fc48dbe7de313b95e66e367685f372d5c7a6b03023"
+    },
+    {
+      "key": "training_scale_146_C1_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_146_C1_+20_attempt1",
+      "seed": 202611291146,
+      "config_sha256": "51f9f8b68c96dcd1f5345a85b63670ea46bb57c19b83491e16b052347f0ceff7"
+    },
+    {
+      "key": "training_scale_147_C1_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_147_C1_+30_attempt1",
+      "seed": 202611291147,
+      "config_sha256": "9348d4daedccadda667f999e27cd32149ba0102ad025cb9714b27554c4dcf40d"
+    },
+    {
+      "key": "training_scale_148_C2_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_148_C2_+0_attempt1",
+      "seed": 202611291148,
+      "config_sha256": "7d1795a68ff97ca2ab223c3d892d7c33e9f788b67f571b0ae7db828c23b069ab"
+    },
+    {
+      "key": "training_scale_149_C2_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_149_C2_+10_attempt1",
+      "seed": 202611291149,
+      "config_sha256": "518d44de7f087f64c557f0dc869d72dcdaa3da0e2e67e85b12166bb6262ffedb"
+    },
+    {
+      "key": "training_scale_150_C2_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_150_C2_+20_attempt1",
+      "seed": 202611291150,
+      "config_sha256": "566ba37b2833ee3dbe7d07f32ec0c7d06f6b85fd49ef16ac9de0a38c291dc4b8"
+    },
+    {
+      "key": "training_scale_151_C2_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_151_C2_+30_attempt1",
+      "seed": 202611291151,
+      "config_sha256": "5083321373b845ea001c64cd8d5160e2348002293ef386d6a1f6870b86aca907"
+    },
+    {
+      "key": "training_scale_152_C2_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_152_C2_+0_attempt1",
+      "seed": 202611291152,
+      "config_sha256": "e44f3fbd60952cd75fac449ac95d5374f7977ea49b4230a1d11cc82a5ed41828"
+    },
+    {
+      "key": "training_scale_153_C2_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_153_C2_+10_attempt1",
+      "seed": 202611291153,
+      "config_sha256": "5e63709522a0d3bc4c328827480a028ea510446fb9e18b34d979f8fb50e6d911"
+    },
+    {
+      "key": "training_scale_154_C2_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_154_C2_+20_attempt1",
+      "seed": 202611291154,
+      "config_sha256": "4adcd13c93fe7ab7e69b19238913107fa5a740acc56dacc57dc456459ea69531"
+    },
+    {
+      "key": "training_scale_155_C2_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_155_C2_+30_attempt1",
+      "seed": 202611291155,
+      "config_sha256": "8ceb9f1c099659562ddf58312100f9fc7732d5aa45d354042d86447f9d96734a"
+    },
+    {
+      "key": "training_scale_156_C2_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_156_C2_+0_attempt1",
+      "seed": 202611291156,
+      "config_sha256": "d2f23628bea96a18e5575b5335eff4b6a900c8f282621e0ca72a049a9876f84f"
+    },
+    {
+      "key": "training_scale_157_C2_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_157_C2_+10_attempt1",
+      "seed": 202611291157,
+      "config_sha256": "5f7e7b7b786ed97d366985da34cfd17ded37c0c3ce05adba2f6bfe3a2b3a930b"
+    },
+    {
+      "key": "training_scale_158_C2_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_158_C2_+20_attempt1",
+      "seed": 202611291158,
+      "config_sha256": "c71b06531db6a48f200c33e55fa3372bbe20a6a0527ae82a2d121731fbe2468c"
+    },
+    {
+      "key": "training_scale_159_C2_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_159_C2_+30_attempt1",
+      "seed": 202611291159,
+      "config_sha256": "3a08dd4cafad12cc02e23f7b430c46538ffb459b600aadd1daae740f9a632fc2"
+    },
+    {
+      "key": "training_scale_160_C2_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_160_C2_+0_attempt1",
+      "seed": 202611291160,
+      "config_sha256": "04cd50679cd05477f5ac871a8c022d475d5f6e5f55403607ac16fd5f501ecadf"
+    },
+    {
+      "key": "training_scale_161_C2_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_161_C2_+10_attempt1",
+      "seed": 202611291161,
+      "config_sha256": "3388ea3636163d434c8dac3074305582ae3f2fb6a8ffb8f8bf102d473a8bdd27"
+    },
+    {
+      "key": "training_scale_162_C2_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_162_C2_+20_attempt1",
+      "seed": 202611291162,
+      "config_sha256": "c7b448c912486bbc1da16c973ef3819e1a039aab211514167e190080f3dfa245"
+    },
+    {
+      "key": "training_scale_163_C2_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_163_C2_+30_attempt1",
+      "seed": 202611291163,
+      "config_sha256": "6b1e588794ac875dc6fa87f432ace38b9179a8eac504417709bf1dfbc902d777"
+    },
+    {
+      "key": "training_scale_164_C2_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_164_C2_+0_attempt1",
+      "seed": 202611291164,
+      "config_sha256": "794845ddf08e2f226ed620ed78db85f3d4f390c6f4b8f5db0050bf507070eb6f"
+    },
+    {
+      "key": "training_scale_165_C2_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_165_C2_+10_attempt1",
+      "seed": 202611291165,
+      "config_sha256": "f86ba7c6784ed635d9427605376e091ddececfcf03de59e538c109716781c3b6"
+    },
+    {
+      "key": "training_scale_166_C2_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_166_C2_+20_attempt1",
+      "seed": 202611291166,
+      "config_sha256": "bb70da5b2a2e8d56b51889a35579a30bbc845e0ec90d0357d9253d2253b966d5"
+    },
+    {
+      "key": "training_scale_167_C2_+30",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_167_C2_+30_attempt1",
+      "seed": 202611291167,
+      "config_sha256": "b158a3c6a14d0cfb8ffd68b32a9e0fe9ed2072108307d8e83052094ffb4c60a4"
+    },
+    {
+      "key": "training_scale_168_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_168_D_+0_attempt1",
+      "seed": 202611291168,
+      "config_sha256": "90d6b0aed1ee88f8f2c8b7e672fb65c2c5aedc097a99d9ab10c567fec0aa79c8"
+    },
+    {
+      "key": "training_scale_169_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_169_D_+10_attempt1",
+      "seed": 202611291169,
+      "config_sha256": "26a0368014c9e13f6035298e9cfcfd7dfdeb6f7c9cf47409b317bb6d7f22f51e"
+    },
+    {
+      "key": "training_scale_170_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_170_D_+20_attempt1",
+      "seed": 202611291170,
+      "config_sha256": "e26a44de359306d199feddc4f7ac92d5e5ae2853700c1e99c2c2ea2fbeb97078"
+    },
+    {
+      "key": "training_scale_171_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_171_D_+0_attempt1",
+      "seed": 202611291171,
+      "config_sha256": "ce5d9329ea0bbb4512008b65b88bd8c4dda190d96ab3f24d72e960aa5c115c8e"
+    },
+    {
+      "key": "training_scale_172_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_172_D_+10_attempt1",
+      "seed": 202611291172,
+      "config_sha256": "e6861c83fd1af7082e5e0a32f7bcabd28a069803727dd07b5f72c37fac560a7a"
+    },
+    {
+      "key": "training_scale_173_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_173_D_+20_attempt1",
+      "seed": 202611291173,
+      "config_sha256": "9b15ef7088e6813419967c3ee34f032fe4bca1716151a78dc4c55f088e9d9a04"
+    },
+    {
+      "key": "training_scale_174_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_174_D_+0_attempt1",
+      "seed": 202611291174,
+      "config_sha256": "645fa3e0cd044444fcbdd5afc83ff24cad7fb3b87d7a92f1c97ee591cd09b2be"
+    },
+    {
+      "key": "training_scale_175_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_175_D_+10_attempt1",
+      "seed": 202611291175,
+      "config_sha256": "5360974b184727ce5dd74be9807b656b0013761301b224dee6f55120389d6ead"
+    },
+    {
+      "key": "training_scale_176_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_176_D_+20_attempt1",
+      "seed": 202611291176,
+      "config_sha256": "3e56c87511b31128daa86e7d8c25b91e1dad0aa87f2a090ef7355d3c9557d2c9"
+    },
+    {
+      "key": "training_scale_177_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_177_D_+0_attempt1",
+      "seed": 202611291177,
+      "config_sha256": "188f09115b66cd26384fa4470779a52312d3f85a50e61d7f386ade86caf2e54b"
+    },
+    {
+      "key": "training_scale_178_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_178_D_+10_attempt1",
+      "seed": 202611291178,
+      "config_sha256": "7a27adfc65c8a38a2e1057b8b8a621a110928870857344ee5adabbfd5701aceb"
+    },
+    {
+      "key": "training_scale_179_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_179_D_+20_attempt1",
+      "seed": 202611291179,
+      "config_sha256": "70b63eb59151fad2a60c2edd327f48bb38fa80cd51f58d17192452156bcbb90b"
+    },
+    {
+      "key": "training_scale_180_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_180_D_+0_attempt1",
+      "seed": 202611291180,
+      "config_sha256": "3a8505cde3f86a70a656abcb7daed22c706457b88de230c433716c6c8850c730"
+    },
+    {
+      "key": "training_scale_181_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_181_D_+10_attempt1",
+      "seed": 202611291181,
+      "config_sha256": "04efddc7361f4fff45b287b161f6fd07147d730917865e786806951519d93ee1"
+    },
+    {
+      "key": "training_scale_182_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_182_D_+20_attempt1",
+      "seed": 202611291182,
+      "config_sha256": "e86c4b1ce6212fa2dc042fcdb40df5447efcccefeab97e21d6c6883aa2fd1f7f"
+    },
+    {
+      "key": "training_scale_183_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_183_D_+0_attempt1",
+      "seed": 202611291183,
+      "config_sha256": "5250062d9fe680b83d857625769c30c92cd38c3cc719f73a38b8bf2370fa3b74"
+    },
+    {
+      "key": "training_scale_184_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_184_D_+10_attempt1",
+      "seed": 202611291184,
+      "config_sha256": "54014d2e5b0aac9a5f4c529432b1d2561eda05616baa50b1986dd1ee6f46a6ee"
+    },
+    {
+      "key": "training_scale_185_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_185_D_+20_attempt1",
+      "seed": 202611291185,
+      "config_sha256": "8e3e268423d9e81ba6dfee9356a1d2c869fe82e695daf14d1e29b2576a262b16"
+    },
+    {
+      "key": "training_scale_186_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_186_D_+0_attempt1",
+      "seed": 202611291186,
+      "config_sha256": "da12d246498d6f1f94b3fb27dc72adbc64dfa08ad716fb716c88629be39e5794"
+    },
+    {
+      "key": "training_scale_187_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_187_D_+10_attempt1",
+      "seed": 202611291187,
+      "config_sha256": "ab4e24520f7a590df80693fe4d8b3e718596a6c690775ddcfe7fd09b00ac844c"
+    },
+    {
+      "key": "training_scale_188_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_188_D_+20_attempt1",
+      "seed": 202611291188,
+      "config_sha256": "daa153bfc0c9c097e7acc6f83abafab4bdd077e86a84a6b2f468b37ff5e9fc81"
+    },
+    {
+      "key": "training_scale_189_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_189_D_+0_attempt1",
+      "seed": 202611291189,
+      "config_sha256": "cda9bba1650a7eb9e21f337e66682c65f5856aa267f9b31fb799a349d1b3ebb1"
+    },
+    {
+      "key": "training_scale_190_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_190_D_+10_attempt1",
+      "seed": 202611291190,
+      "config_sha256": "2bad0ae03d5fd3f514c4e54162fcc0492fed80ebca544f5cc8e2f5c971d0827c"
+    },
+    {
+      "key": "training_scale_191_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_191_D_+20_attempt1",
+      "seed": 202611291191,
+      "config_sha256": "d4cb33021995b065ce0965d7f05509d4d3396d5c34d4da092ac89a2a6728cde4"
+    },
+    {
+      "key": "training_scale_192_D_+0",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_192_D_+0_attempt1",
+      "seed": 202611291192,
+      "config_sha256": "94f70faedccb4ff36d90b13f7506e9a008e674b0ab59025de84407d526e499cb"
+    },
+    {
+      "key": "training_scale_193_D_+10",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_193_D_+10_attempt1",
+      "seed": 202611291193,
+      "config_sha256": "eb52f91270e9888b03a32e3a5a87adc098e626dcee14ccab2b1c50f8eb30a26a"
+    },
+    {
+      "key": "training_scale_194_D_+20",
+      "directory": "runs/algorithm_round2_20261129/formal/experiments/training_scale_194_D_+20_attempt1",
+      "seed": 202611291194,
+      "config_sha256": "ca5ee6a443e7322f5ed73dc04c8939cc4e69201f1bf4425f9f4a95188771d3b8"
+    }
+  ]
+}

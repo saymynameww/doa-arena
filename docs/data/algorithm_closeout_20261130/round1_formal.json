@@ -1,0 +1,430 @@
+{
+  "round": 1,
+  "phase": "formal",
+  "manifest": "runs/algorithm_matrix_20261129/formal/results.json",
+  "manifest_sha256": "e4967d009735d283bc3ad752abb1ae49547dc98100d294df2a44b9f5892020fb",
+  "protocol": "runs/algorithm_matrix_20261129/formal/protocol.json",
+  "scoring_version": 1,
+  "cases": [
+    {
+      "key": "arena_default_on_grid_-10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_on_grid_-10_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "efd8d28d70a381f92c398038ec362b487bd3b573409039c332922cd5e0748d23"
+    },
+    {
+      "key": "arena_default_on_grid_-5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_on_grid_-5_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "1ff7b0e3570cf3ab4e17bc67f3ff9ad9c406e0c98818ca7a63b6bc0d1bb6c08f"
+    },
+    {
+      "key": "arena_default_on_grid_+0",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_on_grid_+0_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "2a78c70cba03224b4b1ee352aff2ce0c895b445b97c705fcc48609985878b435"
+    },
+    {
+      "key": "arena_default_on_grid_+5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_on_grid_+5_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "0855747050d1a8e9c000c0b421d967a47cc55c8758093e776228d9e3b0242f83"
+    },
+    {
+      "key": "arena_default_on_grid_+10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_on_grid_+10_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "0b3f774a10cd9f85aad859b54a88a8251e42521dd51bcb97dbcd92289196e7a1"
+    },
+    {
+      "key": "arena_default_on_grid_+15",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_on_grid_+15_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "4b949f66f054119e46f87369672c5d2f5a868a8940a0fc7684f5954bb16b6206"
+    },
+    {
+      "key": "arena_default_on_grid_+20",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_on_grid_+20_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "519358e0ed7c771f90bb3fe81c33f1fbc222090612b31b511781abbe23b981b5"
+    },
+    {
+      "key": "arena_default_off_grid_-10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_off_grid_-10_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "6e432fb7313db253d27c14fcfad146503608e115445a26a7afef1a8f3a488192"
+    },
+    {
+      "key": "arena_default_off_grid_-5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_off_grid_-5_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "a5742de2adba444ed8624e1d03eb29cb8613d86378628004c0a505841fa42040"
+    },
+    {
+      "key": "arena_default_off_grid_+0",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_off_grid_+0_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "f4d516a89d4f881ef9e07aaa4cce01e49e2ae89784101dde950d584d4c37a207"
+    },
+    {
+      "key": "arena_default_off_grid_+5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_off_grid_+5_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "5dea22468639f4db919d5d69f3a81516d0b5b1b357ffa1333cbc1e4b816ab053"
+    },
+    {
+      "key": "arena_default_off_grid_+10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_off_grid_+10_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "cec6247ca88a1d368ee284f5f1d24bbe5a193e832e9f2c294448859f45ff6d14"
+    },
+    {
+      "key": "arena_default_off_grid_+15",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_off_grid_+15_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "ba4843d356954e8c12f011b46d3ee5240dd275fe71a171551f9ad5ab3cffa0fa"
+    },
+    {
+      "key": "arena_default_off_grid_+20",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_off_grid_+20_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "dea935e3c7c8b32a7b3c8ab8318277abe5bde714d31b6b8dc421d6b32e8a44cd"
+    },
+    {
+      "key": "arena_default_close_-10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_-10_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "9dd57cb89f4613970f0a66747fbf82ea81440a312c1d2af42f60ade28bf9095e"
+    },
+    {
+      "key": "arena_default_close_-5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_-5_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "9e7a2385cf23fe2931276fa1f2523d62872928644183a234e4da1eb2190862d3"
+    },
+    {
+      "key": "arena_default_close_+0",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_+0_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "9dfcaf45d5b9bc9b1ddc9096643be5e7d1cd3d08a5b9d752722bf508b1a634cd"
+    },
+    {
+      "key": "arena_default_close_+5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_+5_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "bc478f2302e494afc851964eeb252d40f38e223b8f0d0352821918b2eccceca6"
+    },
+    {
+      "key": "arena_default_close_+10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_+10_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "064028df44bb6dcfdc864e5ee292e0b59b1bf79675b754ec7a53928cc4d7da3c"
+    },
+    {
+      "key": "arena_default_close_+15",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_+15_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "33a67fb4327e44917f6674ac46962c80563a9de7e50197d3735c1ad3ed953a3b"
+    },
+    {
+      "key": "arena_default_close_+20",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_+20_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "95251cdca7bf164ec37bbe587ab56cf28cab0cdb49da165892326e8355a83b8d"
+    },
+    {
+      "key": "arena_default_endfire_-10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_endfire_-10_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "9d1029e29ad6ce5bdda9694a16a3ae775fb0d56e019de4cb99ecf1e8389e6ec8"
+    },
+    {
+      "key": "arena_default_endfire_-5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_endfire_-5_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "8cbe20efa3e5f3e3d9923679d3de20d4b30cd4b40fa7c356755553b28cf96eb7"
+    },
+    {
+      "key": "arena_default_endfire_+0",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_endfire_+0_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "9f7ec811efb0f1b38c622c67425d2096cfd3f844fe3e6a5cdf2211a2bb40ff25"
+    },
+    {
+      "key": "arena_default_endfire_+5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_endfire_+5_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "d3a8898b8dbeafaab72c17e9a271583e87d70b2eff9574e8f6f12f5ea922a326"
+    },
+    {
+      "key": "arena_default_endfire_+10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_endfire_+10_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "f6cf892b37d49b15c9e6e83f867287d5cbbca636d9db647fb22ed2b84344adf7"
+    },
+    {
+      "key": "arena_default_endfire_+15",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_endfire_+15_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "5ecb346938ecc929aa422b90a680202986749084a30d5ef26aaf949fc9818abd"
+    },
+    {
+      "key": "arena_default_endfire_+20",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_endfire_+20_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "cb94cd973ac84f4d3ec141164364bc2062f24644c82a0247f25c4c0ed4bcd105"
+    },
+    {
+      "key": "arena_default_close_endfire_-10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_endfire_-10_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "c0b2eae1b9d50fedefe3eb11873ad25179a8b51ec24b8eb7c673e13b9b947559"
+    },
+    {
+      "key": "arena_default_close_endfire_-5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_endfire_-5_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "c4f344f2a64a06f898d09eca6a869129934138fbe873f491c917bf471387f50f"
+    },
+    {
+      "key": "arena_default_close_endfire_+0",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_endfire_+0_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "38ae5d5963e30bb6cd3451ca5db2705ed3c367274d86d69a29e8e2bdacd2d597"
+    },
+    {
+      "key": "arena_default_close_endfire_+5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_endfire_+5_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "190b531d604f292cdccd310c3b9669dcd267a534269020f72be75498722c95d5"
+    },
+    {
+      "key": "arena_default_close_endfire_+10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_endfire_+10_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "522fb26ca2d4c678640437f64b530353b878bb84d6077490bd5ead67fb440f6d"
+    },
+    {
+      "key": "arena_default_close_endfire_+15",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_endfire_+15_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "79d24d62aafd5b3d2af02eeb406cd77bb1a544381eb0488120957ef3dde7169d"
+    },
+    {
+      "key": "arena_default_close_endfire_+20",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/arena_default_close_endfire_+20_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "0c0582d7d9d381716cf1e28d7d550e0ad5bd02ffeb9d06f68756104770f144bf"
+    },
+    {
+      "key": "training_scale_on_grid_-10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_on_grid_-10_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "6a296ccc4f82ed26900aeb2e83bb78492f21a69df6922f1a404ae6426ddc4de1"
+    },
+    {
+      "key": "training_scale_on_grid_-5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_on_grid_-5_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "7a0da84d6f9bdf0bf35c085c7b2e80400d3c13312027ab886112761c0fad731d"
+    },
+    {
+      "key": "training_scale_on_grid_+0",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_on_grid_+0_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "b45542ba4db92bdc1922780b68208336d6a6c6fecac61eff1f5a920afc777f53"
+    },
+    {
+      "key": "training_scale_on_grid_+5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_on_grid_+5_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "3f048c61e32cbb6c93643bc1b3d9dab529791771a5ba32ae33d5b6b2e483a34f"
+    },
+    {
+      "key": "training_scale_on_grid_+10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_on_grid_+10_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "853d70f10b33d8397a5e47c293c6bd21279556b0e36fc663023cbd081a2a5f19"
+    },
+    {
+      "key": "training_scale_on_grid_+15",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_on_grid_+15_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "f9ff5e8520344d8da1389d71645b437246b5536cceeafbd0cd849cd6d84a4398"
+    },
+    {
+      "key": "training_scale_on_grid_+20",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_on_grid_+20_attempt1",
+      "seed": 2026112900,
+      "config_sha256": "f91c9957573713b0be8e4dd1519e910ee0d6ff5d37f47dea93f911d21234dacf"
+    },
+    {
+      "key": "training_scale_off_grid_-10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_off_grid_-10_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "ed188a0413f6738d0eced36f51fc217bf479ae9935ffbfe84385bc18d88d1345"
+    },
+    {
+      "key": "training_scale_off_grid_-5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_off_grid_-5_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "f5844b37860ec77d94513f6542b5c7358929c565a6acb97b76e6e0d5b09a1176"
+    },
+    {
+      "key": "training_scale_off_grid_+0",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_off_grid_+0_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "fbe162ba9f2cab24e807e0b0822dd4f88ca7968faaab490aba2e4c1d209cab5d"
+    },
+    {
+      "key": "training_scale_off_grid_+5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_off_grid_+5_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "e25c644ff3c12061e823197fcdddedb7b4e5138f14734efb7f2c95dbddf8cb9c"
+    },
+    {
+      "key": "training_scale_off_grid_+10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_off_grid_+10_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "4441c606e1903dcbe370be9a88bcb00c5adc29c6771a1c33e520c12c5bfd252a"
+    },
+    {
+      "key": "training_scale_off_grid_+15",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_off_grid_+15_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "2c92588595cb339bf7f022c6cdb74782c807e7fc2c6485e055471cf031521d7f"
+    },
+    {
+      "key": "training_scale_off_grid_+20",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_off_grid_+20_attempt1",
+      "seed": 2026112901,
+      "config_sha256": "09cba75d41b3c7dccbf524ef3bffa3619e6b64902145e08e1beffd82f5917161"
+    },
+    {
+      "key": "training_scale_close_-10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_-10_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "6c9c2d564899aa9812e7103b8f2269fef2f56a0c2c3385df8f0ea3df35ed5c7e"
+    },
+    {
+      "key": "training_scale_close_-5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_-5_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "c8580dcfe55f02544bf715be4d9682d62cb4552bb4d5ec79b21ac04ab3893ce6"
+    },
+    {
+      "key": "training_scale_close_+0",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_+0_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "32a6a4ec619ee6029391671683c8a7b1510c035993a521d30e69acef1b4f33b3"
+    },
+    {
+      "key": "training_scale_close_+5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_+5_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "0132d8169ec4cca097101d87eb29e13551a2ca3ed637f6fb809e4efec9302b76"
+    },
+    {
+      "key": "training_scale_close_+10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_+10_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "ac4eb167179c2184e648e4dde0d820f9c87fba40109fbe3a122adcc1124592c6"
+    },
+    {
+      "key": "training_scale_close_+15",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_+15_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "0a9fa2ba3981079dfb4ce5d3758ba4e9611e0589b4cf65cf52dc845a236718b7"
+    },
+    {
+      "key": "training_scale_close_+20",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_+20_attempt1",
+      "seed": 2026112902,
+      "config_sha256": "9403a69ea083f58ac0d731def13c79222800c644801d5424a1a733a927ec918b"
+    },
+    {
+      "key": "training_scale_endfire_-10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_endfire_-10_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "1469872200a3b66fc720c8115ba7d7386ee1e94d6c871c3d8ecd20481fa1d004"
+    },
+    {
+      "key": "training_scale_endfire_-5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_endfire_-5_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "2979f0c40f107ebdbe4dc545dc4ab54e0158a0b1d5299e8189c142a618d6862a"
+    },
+    {
+      "key": "training_scale_endfire_+0",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_endfire_+0_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "a195c946024c68af47a030f43dbbb652d3871df18542d28a68f3615dbb7c12c4"
+    },
+    {
+      "key": "training_scale_endfire_+5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_endfire_+5_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "f23cb037abd666824a9eb5558b574175727cca4dd01fd91f0563559dcd2ca281"
+    },
+    {
+      "key": "training_scale_endfire_+10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_endfire_+10_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "734893d595a25053564a688045e653f99516fee606d43dcdfb97b0eaf4374794"
+    },
+    {
+      "key": "training_scale_endfire_+15",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_endfire_+15_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "ee15bad3a142225f00b1e6f92d511c732a6e282044b4674e9a5643567fec4724"
+    },
+    {
+      "key": "training_scale_endfire_+20",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_endfire_+20_attempt1",
+      "seed": 2026112903,
+      "config_sha256": "3334115f5411971f1b1feedac2008e899fd68262a078afc1c0cc2330fdb80ed6"
+    },
+    {
+      "key": "training_scale_close_endfire_-10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_endfire_-10_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "1e64aec65951fba2fa931810cc290e41a7fd1398dfa4f068ae45572d585da68a"
+    },
+    {
+      "key": "training_scale_close_endfire_-5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_endfire_-5_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "1c87a784d80480f82cf100f62f72bbc2361a74c017f4acad03deda37abec9463"
+    },
+    {
+      "key": "training_scale_close_endfire_+0",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_endfire_+0_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "ab0baa38f3d0cb3cd9c368c407d6532f34a90e42f1027fa87f561baa350b2e06"
+    },
+    {
+      "key": "training_scale_close_endfire_+5",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_endfire_+5_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "f0a73761740ce16e6700a0f84ed8ac4dc7f3224f4423700101b9ebe0c58d901a"
+    },
+    {
+      "key": "training_scale_close_endfire_+10",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_endfire_+10_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "31153ee644d36ced46e0a414f28d6db2b9c2b4f296c36e5c1d8f10163c297788"
+    },
+    {
+      "key": "training_scale_close_endfire_+15",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_endfire_+15_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "4a6571b15b9dea06d6e20810ea4cddeff28ca3a6087f7fe8c5b6cf103319d634"
+    },
+    {
+      "key": "training_scale_close_endfire_+20",
+      "directory": "runs/algorithm_matrix_20261129/formal/experiments/training_scale_close_endfire_+20_attempt1",
+      "seed": 2026112904,
+      "config_sha256": "e3c81dc06a1feacae7d3aedcba9e85d4b485d92ad09f2801e64d4362572bdc0d"
+    }
+  ]
+}

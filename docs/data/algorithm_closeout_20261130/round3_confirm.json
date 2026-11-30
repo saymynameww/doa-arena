@@ -1,0 +1,58 @@
+{
+  "round": 3,
+  "phase": "confirm",
+  "manifest": "runs/algorithm_round3_20261129/confirm/results.json",
+  "manifest_sha256": "dc8ba60808e0713b1751e21d714a7f23dd13e444e08dccc655ef9775f7f3ac45",
+  "protocol": "runs/algorithm_round3_20261129/confirm/protocol.json",
+  "scoring_version": 2,
+  "cases": [
+    {
+      "key": "strong_056_A_+15",
+      "directory": "runs/algorithm_round3_20261129/confirm/experiments/strong_056_A_+15_attempt1",
+      "seed": 2026112903056,
+      "config_sha256": "fb80d8dfea1183a13d2fde8c01b03a701e92976fe52821ab34f8d939aa04c7cc"
+    },
+    {
+      "key": "weak_058_A_+15",
+      "directory": "runs/algorithm_round3_20261129/confirm/experiments/weak_058_A_+15_attempt1",
+      "seed": 2026112903058,
+      "config_sha256": "c4f64273559e8e7801a3674104281c0aac8adae91069f145ed8b2c5323cdd0b4"
+    },
+    {
+      "key": "strong_140_A_+15",
+      "directory": "runs/algorithm_round3_20261129/confirm/experiments/strong_140_A_+15_attempt1",
+      "seed": 2026112903140,
+      "config_sha256": "defab2c118359f8ecbf2ebd9a0bb4ec1776e7f5bca37d143bca42950acfef694"
+    },
+    {
+      "key": "weak_142_A_+15",
+      "directory": "runs/algorithm_round3_20261129/confirm/experiments/weak_142_A_+15_attempt1",
+      "seed": 2026112903142,
+      "config_sha256": "bb541cc5f6a8d665c5131f65821d06c08e8073229d93e0c3291359bf878ba2dd"
+    },
+    {
+      "key": "per_source_230_B_+10",
+      "directory": "runs/algorithm_round3_20261129/confirm/experiments/per_source_230_B_+10_attempt1",
+      "seed": 2026112903230,
+      "config_sha256": "ea4dc136cf8c18e7a3939c88c9cb912fe8edf6d66cc7b986725ad3227c0ab66e"
+    },
+    {
+      "key": "total_231_B_+10",
+      "directory": "runs/algorithm_round3_20261129/confirm/experiments/total_231_B_+10_attempt1",
+      "seed": 2026112903231,
+      "config_sha256": "333021f06d19cd7599fd6d408cadd65bf7d03841ce1c31bccca364a81c8e3cb3"
+    },
+    {
+      "key": "spacing_288_C_+15",
+      "directory": "runs/algorithm_round3_20261129/confirm/experiments/spacing_288_C_+15_attempt1",
+      "seed": 2026112903288,
+      "config_sha256": "3127f4ba824675d84f64a8a7720858b1641ebc370892b27cd9e98c5d08c8069e"
+    },
+    {
+      "key": "aperture_296_C_+15",
+      "directory": "runs/algorithm_round3_20261129/confirm/experiments/aperture_296_C_+15_attempt1",
+      "seed": 2026112903296,
+      "config_sha256": "054c6ee657c353fa37f31c86f85192701a944c2f6a22fadc88be5357e7d0881f"
+    }
+  ]
+}

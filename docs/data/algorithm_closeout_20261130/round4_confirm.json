@@ -1,0 +1,262 @@
+{
+  "round": 4,
+  "phase": "confirm",
+  "manifest": "runs/algorithm_round4_20261130/confirm/results.json",
+  "manifest_sha256": "86faca6e1cd90981b7782e93e783004815dafe8c2472e11f47cc22190612699e",
+  "protocol": "runs/algorithm_round4_20261130/confirm/protocol.json",
+  "scoring_version": 2,
+  "cases": [
+    {
+      "key": "A_092_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/A_092_true_blind_attempt1",
+      "seed": 2026113020012,
+      "config_sha256": "ee268c134254c856efeaf9b421481583c6d720cbab3065f001ca5abf501e7703"
+    },
+    {
+      "key": "A_096_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/A_096_true_blind_attempt1",
+      "seed": 2026113020012,
+      "config_sha256": "11f0cf081bc9b9a921150b8ff9f8c351eb1ed7a15d6beae51e3fcf468b1ac56b"
+    },
+    {
+      "key": "A_099_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/A_099_true_blind_attempt1",
+      "seed": 2026113020012,
+      "config_sha256": "f83553a2f43426c188b736c9aa82fdfc38c35b3e81e1a64a883dc4c45fba9344"
+    },
+    {
+      "key": "B_433_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_433_true_blind_attempt1",
+      "seed": 2026113020100,
+      "config_sha256": "77a5534b9a42b83b02094b658f4a830b46a77500462ff4e333d78daade3d512c"
+    },
+    {
+      "key": "B_434_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_434_true_blind_attempt1",
+      "seed": 2026113020101,
+      "config_sha256": "223ae92d9e8df81443e615c45a3a153327e84b4d110af10d1bc80446c7930f81"
+    },
+    {
+      "key": "B_435_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_435_true_blind_attempt1",
+      "seed": 2026113020102,
+      "config_sha256": "0b506dfa44c82338b7a107a8f65945072e448cfd92a362c81421007181b21e6e"
+    },
+    {
+      "key": "B_436_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_436_true_blind_attempt1",
+      "seed": 2026113020103,
+      "config_sha256": "9e7b179cad77cd727987778cf383eb486e93d2ef1ebb58d1646ba477bfe0d333"
+    },
+    {
+      "key": "B_437_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_437_true_blind_attempt1",
+      "seed": 2026113020104,
+      "config_sha256": "5602bdb8997e6ea4bebf50b5f2c8693277003c1a5604106cbb1a263c4e2502b6"
+    },
+    {
+      "key": "B_438_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_438_true_blind_attempt1",
+      "seed": 2026113020105,
+      "config_sha256": "2e4a373e4b833942938a5f2aafff77d75802b2c285e9ea51ad3e1924c386dd1f"
+    },
+    {
+      "key": "B_439_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_439_true_blind_attempt1",
+      "seed": 2026113020106,
+      "config_sha256": "f7f994ab07822b0075379f1d91f1c9b1bc6079fd8e79a8c960788b6c766d38e2"
+    },
+    {
+      "key": "B_440_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_440_true_blind_attempt1",
+      "seed": 2026113020107,
+      "config_sha256": "e090620973f6c44274db616ba090840243d81c8274e27ba194192e7c04ac99d6"
+    },
+    {
+      "key": "B_441_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_441_true_blind_attempt1",
+      "seed": 2026113020108,
+      "config_sha256": "7782a3f555525f6694b40e248470649c159354f5229256d961f2564b8674dc9b"
+    },
+    {
+      "key": "B_442_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_442_true_blind_attempt1",
+      "seed": 2026113020109,
+      "config_sha256": "f2b7b60e42ab8cbeef34f4a90ef61ea25d7532fb07c3d7fbdcb371127a0748b9"
+    },
+    {
+      "key": "B_443_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_443_true_blind_attempt1",
+      "seed": 2026113020110,
+      "config_sha256": "254285e99d5cd26829caa0e5dbc1963d8419468522b791ca035394ee9e18f972"
+    },
+    {
+      "key": "B_444_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_444_true_blind_attempt1",
+      "seed": 2026113020111,
+      "config_sha256": "36f8cd9045a7b0626fe36d67d15d382c132ab8ff2cc83f837e89bddf8eab983e"
+    },
+    {
+      "key": "B_445_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_445_true_blind_attempt1",
+      "seed": 2026113020112,
+      "config_sha256": "3ef16c179ee9ad3247b3e7edc00e0dcbee94c3a7462c9cb00676ce76db6dc17a"
+    },
+    {
+      "key": "B_446_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_446_true_blind_attempt1",
+      "seed": 2026113020113,
+      "config_sha256": "0c47d203021f66125f6fcfeb9eb0387c61bb72aee49ef661cbea3ea866a8dca0"
+    },
+    {
+      "key": "B_447_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_447_true_blind_attempt1",
+      "seed": 2026113020114,
+      "config_sha256": "14cd7b8b5203629f712b9de7479f2a73e27da3d4586d7e11ad104d7d9a3c90d9"
+    },
+    {
+      "key": "B_448_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_448_true_blind_attempt1",
+      "seed": 2026113020115,
+      "config_sha256": "5a6e4086d3ea63d918acb1d0ebd55b4ec6ec580773b4c29901f66d344f482e65"
+    },
+    {
+      "key": "B_449_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_449_true_blind_attempt1",
+      "seed": 2026113020116,
+      "config_sha256": "ca7832461e5a166fb8802f305b6d25a924f8396aaec084b912e0d9be466712ac"
+    },
+    {
+      "key": "B_450_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_450_true_blind_attempt1",
+      "seed": 2026113020117,
+      "config_sha256": "4334eca40f10aed9838f6158f0337480758e2a2175e9a2982743b4fb20c624ad"
+    },
+    {
+      "key": "B_451_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_451_true_blind_attempt1",
+      "seed": 2026113020118,
+      "config_sha256": "daafdfdc8dbb81b0ab1f7078a88d601be3be2272ecb7e7fd59dee9097f0d9e71"
+    },
+    {
+      "key": "B_452_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/B_452_true_blind_attempt1",
+      "seed": 2026113020119,
+      "config_sha256": "59a14d40df265be6e4d88fbaf5e2c371ecebc89d67bc77ee5dfda3c72b77c8fe"
+    },
+    {
+      "key": "C_541_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/C_541_true_blind_attempt1",
+      "seed": 2026113020012,
+      "config_sha256": "8894760bb102d5007d635aaf06bf1dbc1b0f8f001d0012e3158ced7f386b3c35"
+    },
+    {
+      "key": "C_542_true_known",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/C_542_true_known_attempt1",
+      "seed": 2026113020012,
+      "config_sha256": "059d126f91d3421219436f6f1c4f6c34558121d1ec6ad7e207dedb5a787530a0"
+    },
+    {
+      "key": "C_543_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/C_543_true_blind_attempt1",
+      "seed": 2026113020012,
+      "config_sha256": "b0879aec8395b1878b62d49d789f96da8672cf0461e5f67bb5d8ac84e027f8e5"
+    },
+    {
+      "key": "C_544_true_known",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/C_544_true_known_attempt1",
+      "seed": 2026113020012,
+      "config_sha256": "e1001c168e2653d46c3c0f4c5c006be5d9da270cda8b67d87e1f4a6b1d729c28"
+    },
+    {
+      "key": "D_611_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/D_611_true_blind_attempt1",
+      "seed": 2026113021022,
+      "config_sha256": "6a93396aa02fc14aae88eb09fa6682abce06ea9246dfb015ac5e78c0eeda91e7"
+    },
+    {
+      "key": "D_612_mdl_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/D_612_mdl_blind_attempt1",
+      "seed": 2026113021022,
+      "config_sha256": "2d4676c8b2b55c2e29270e3eda0c166ab10fb4064fc72cac785d571531d828ed"
+    },
+    {
+      "key": "D_613_aic_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/D_613_aic_blind_attempt1",
+      "seed": 2026113021022,
+      "config_sha256": "1bcd82b02652fc59d31257240eea59b74b8739247e44cd9ed9470355354cf077"
+    },
+    {
+      "key": "D_752_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/D_752_true_blind_attempt1",
+      "seed": 2026113021069,
+      "config_sha256": "ae28dcc79672c7382c8cffb926b4c26b19f5ac84d393c73e228d8a3291c79c22"
+    },
+    {
+      "key": "D_753_mdl_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/D_753_mdl_blind_attempt1",
+      "seed": 2026113021069,
+      "config_sha256": "22fd2140082f172b27563efb909ac2d39a34e6d3565d2977e15f9f2967ea8762"
+    },
+    {
+      "key": "D_754_aic_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/D_754_aic_blind_attempt1",
+      "seed": 2026113021069,
+      "config_sha256": "1a5f3234adede72572e7c783496de0a1cdd6706b7bec3734e9a8434c37586555"
+    },
+    {
+      "key": "E_815_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/E_815_true_blind_attempt1",
+      "seed": 2026113022001,
+      "config_sha256": "78e279c2776b309e1fc0f525f730a12871ad2f4bc35064b56c228ce821ec987d"
+    },
+    {
+      "key": "E_816_mdl_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/E_816_mdl_blind_attempt1",
+      "seed": 2026113022001,
+      "config_sha256": "be7cd43a6da11d9fb6a157dc018a4e169cf6198ed4dc04262ebc2faac0b7561a"
+    },
+    {
+      "key": "E_817_aic_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/E_817_aic_blind_attempt1",
+      "seed": 2026113022001,
+      "config_sha256": "97719ea31b7f2dd8e5624eff1b8e083fac43f81937daa974456762ca334615de"
+    },
+    {
+      "key": "E_878_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/E_878_true_blind_attempt1",
+      "seed": 2026113022011,
+      "config_sha256": "2b2874647fd2a81643cb1f9ee38f3161bf8ff62c0084b155d58eea787c1a2329"
+    },
+    {
+      "key": "E_879_mdl_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/E_879_mdl_blind_attempt1",
+      "seed": 2026113022011,
+      "config_sha256": "25ed70f054c05e8a16afef153047de80d271eb3bd4865317312748d30dc4a925"
+    },
+    {
+      "key": "E_880_aic_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/E_880_aic_blind_attempt1",
+      "seed": 2026113022011,
+      "config_sha256": "e1150a87027ba1db864887d1a4c85b666b577f9e43bc3eb16fdcaa800895b163"
+    },
+    {
+      "key": "E_890_true_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/E_890_true_blind_attempt1",
+      "seed": 2026113022011,
+      "config_sha256": "9d0677390fcaa7c1135f3dfcd7e3e804584b6c6a27087f5b186ebd6d6fb2eb77"
+    },
+    {
+      "key": "E_891_mdl_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/E_891_mdl_blind_attempt1",
+      "seed": 2026113022011,
+      "config_sha256": "d50530c08d997126d3020c1dd5c22e3aefab8793483f4874cd115c64d7e5a977"
+    },
+    {
+      "key": "E_892_aic_blind",
+      "directory": "D:/10_Projects/DOA_Estimation/Arena/runs/algorithm_round4_20261130/confirm/experiments/E_892_aic_blind_attempt1",
+      "seed": 2026113022011,
+      "config_sha256": "0a849bcaa1837f4d4e54d35586032cb86002587cd453f67ba8cb2b3c4f8f72a8"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-30",
+  "batches": [
+    {
+      "round": 1,
+      "phase": "formal",
+      "manifest": "runs/algorithm_matrix_20261129/formal/results.json",
+      "manifest_sha256": "e4967d009735d283bc3ad752abb1ae49547dc98100d294df2a44b9f5892020fb",
+      "protocol": "runs/algorithm_matrix_20261129/formal/protocol.json",
+      "scoring_version": 1,
+      "index": "round1_formal.json",
+      "conditions": 70
+    },
+    {
+      "round": 2,
+      "phase": "formal",
+      "manifest": "runs/algorithm_round2_20261129/formal/results.json",
+      "manifest_sha256": "260f1ec90e77936fc9b15137af34d5f7cd227073a7c32071ddee6b1da85a4cc2",
+      "protocol": "runs/algorithm_round2_20261129/formal/protocol.json",
+      "scoring_version": 2,
+      "index": "round2_formal.json",
+      "conditions": 390
+    },
+    {
+      "round": 2,
+      "phase": "confirm",
+      "manifest": "runs/algorithm_round2_20261129/confirm/results.json",
+      "manifest_sha256": "5591e8811e965af339c592b756c9f7c39a5774d817a362d0fdec1dd980b89cc4",
+      "protocol": "runs/algorithm_round2_20261129/confirm/protocol.json",
+      "scoring_version": 2,
+      "index": "round2_confirm.json",
+      "conditions": 8
+    },
+    {
+      "round": 3,
+      "phase": "formal",
+      "manifest": "runs/algorithm_round3_20261129/formal/results.json",
+      "manifest_sha256": "4b9a0a9ba0a9a594d0a1b4d62aece4b4d6ef2fed742a80b3e3756d5fea943e93",
+      "protocol": "runs/algorithm_round3_20261129/formal/protocol.json",
+      "scoring_version": 2,
+      "index": "round3_formal.json",
+      "conditions": 314
+    },
+    {
+      "round": 3,
+      "phase": "confirm",
+      "manifest": "runs/algorithm_round3_20261129/confirm/results.json",
+      "manifest_sha256": "dc8ba60808e0713b1751e21d714a7f23dd13e444e08dccc655ef9775f7f3ac45",
+      "protocol": "runs/algorithm_round3_20261129/confirm/protocol.json",
+      "scoring_version": 2,
+      "index": "round3_confirm.json",
+      "conditions": 8
+    },
+    {
+      "round": 4,
+      "phase": "formal",
+      "manifest": "runs/algorithm_round4_20261130/formal/results.json",
+      "manifest_sha256": "f9b8b62eae510909a77a3a1154aa0560d20c218caa5f5958e84d41549f4fd93b",
+      "protocol": "runs/algorithm_round4_20261130/formal/protocol.json",
+      "scoring_version": 2,
+      "index": "round4_formal.json",
+      "conditions": 893
+    },
+    {
+      "round": 4,
+      "phase": "confirm",
+      "manifest": "runs/algorithm_round4_20261130/confirm/results.json",
+      "manifest_sha256": "86faca6e1cd90981b7782e93e783004815dafe8c2472e11f47cc22190612699e",
+      "protocol": "runs/algorithm_round4_20261130/confirm/protocol.json",
+      "scoring_version": 2,
+      "index": "round4_confirm.json",
+      "conditions": 42
+    }
+  ],
+  "first_round_rescoring": "runs/algorithm_matrix_20261129/scoring_v2",
+  "first_round_current_scoring_version": 2,
+  "rescoring_hashes": {
+    "runs/algorithm_matrix_20261129/scoring_v2/summary.json": "c02b304f0488715cd50351d203ae4e9342224b28543dff178fadf6fdc11fc8a3",
+    "runs/algorithm_matrix_20261129/scoring_v2/comparison.json": "f73f6d9419f0a272b66107bc14d703d36cc9d9e65f99d29c58c108424a1d6b81",
+    "runs/algorithm_matrix_20261129/scoring_v2/comparison.csv": "353adfad6685e2837642e0303f82e56534ae340ffbc11a35f1cd68f3b1ae7c62"
+  },
+  "cost": "runs/algorithm_closeout_20261130/formal",
+  "cost_repeat": "runs/algorithm_closeout_20261130/repeat",
+  "cost_summaries": [
+    "docs/figures/algorithm_closeout_20261130/formal/summary.json",
+    "docs/figures/algorithm_closeout_20261130/repeat/summary.json"
+  ],
+  "failures": "retained_failures.json",
+  "raw_data_committed": false
+}

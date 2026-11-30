@@ -1,0 +1,58 @@
+{
+  "round": 2,
+  "phase": "confirm",
+  "manifest": "runs/algorithm_round2_20261129/confirm/results.json",
+  "manifest_sha256": "5591e8811e965af339c592b756c9f7c39a5774d817a362d0fdec1dd980b89cc4",
+  "protocol": "runs/algorithm_round2_20261129/confirm/protocol.json",
+  "scoring_version": 2,
+  "cases": [
+    {
+      "key": "training_scale_005_A_+0",
+      "directory": "runs/algorithm_round2_20261129/confirm/experiments/training_scale_005_A_+0_attempt1",
+      "seed": 202611293005,
+      "config_sha256": "08e11d80a2053f69742b655cc76b6b4aeb4706b2cb4b5b55eb3c5beb19b23f39"
+    },
+    {
+      "key": "training_scale_007_A_+20",
+      "directory": "runs/algorithm_round2_20261129/confirm/experiments/training_scale_007_A_+20_attempt1",
+      "seed": 202611293007,
+      "config_sha256": "6ebaf1cdbabd8799962365caedb4bfea208ea6b8513eb55cf4bf5c6c9a40f69e"
+    },
+    {
+      "key": "training_scale_029_A_+0",
+      "directory": "runs/algorithm_round2_20261129/confirm/experiments/training_scale_029_A_+0_attempt1",
+      "seed": 202611293029,
+      "config_sha256": "cf6ce45ca608031d0a16962ee38f866c1acddc24274b3f42074a53b6c130b5cb"
+    },
+    {
+      "key": "training_scale_031_A_+20",
+      "directory": "runs/algorithm_round2_20261129/confirm/experiments/training_scale_031_A_+20_attempt1",
+      "seed": 202611293031,
+      "config_sha256": "56af8f8b636ec1c5268dc7beaa9b367fa31753155621d2ce86d8f387a36e7df2"
+    },
+    {
+      "key": "training_scale_189_D_+0",
+      "directory": "runs/algorithm_round2_20261129/confirm/experiments/training_scale_189_D_+0_attempt1",
+      "seed": 202611293189,
+      "config_sha256": "fa4e40a6801676be91acd371988d573d5e492b53b0ce1e2dd066dc8fa2f0c642"
+    },
+    {
+      "key": "training_scale_191_D_+20",
+      "directory": "runs/algorithm_round2_20261129/confirm/experiments/training_scale_191_D_+20_attempt1",
+      "seed": 202611293191,
+      "config_sha256": "fab22b6fb9925da1d80d4e154e53311ded93291b981109e3845b579f4c66f074"
+    },
+    {
+      "key": "training_scale_192_D_+0",
+      "directory": "runs/algorithm_round2_20261129/confirm/experiments/training_scale_192_D_+0_attempt1",
+      "seed": 202611293192,
+      "config_sha256": "86a3984270567612d6af1baba88ca5c325540cae0d8805dd5238201f4e4c0281"
+    },
+    {
+      "key": "training_scale_194_D_+20",
+      "directory": "runs/algorithm_round2_20261129/confirm/experiments/training_scale_194_D_+20_attempt1",
+      "seed": 202611293194,
+      "config_sha256": "d6950c8be3a6adfcc6114e4186ed337eb94057dcb6f44a6bfa6aad600524c8da"
+    }
+  ]
+}
