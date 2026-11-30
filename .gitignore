@@ -63,3 +63,9 @@ node_modules/
 frontend/node_modules/
 *.log
 packages/arena/src/arena/server/static/
+
+# 算法批量验证图表仅保留本地；摘要与索引仍跟踪
+docs/figures/algorithm_*/*.png
+docs/figures/algorithm_*/*.pdf
+docs/figures/algorithm_*/**/*.png
+docs/figures/algorithm_*/**/*.pdf
