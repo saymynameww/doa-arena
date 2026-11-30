@@ -9,6 +9,7 @@ import time
 import traceback
 from collections.abc import Callable
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
+from copy import deepcopy
 from dataclasses import replace
 
 import numpy as np
@@ -67,14 +68,15 @@ def run_trial(
     Returns:
         试验结果
     """
-    # 生成观测数据
+    # 掩码必须使用生成观测前的误差分支状态，不能在生成后再次抽取另一套故障。
+    array_rng = deepcopy(trial_rng)
     obs = scenario_gen.generate(trial_rng)
     if source_count != "true":
         from .source_count import estimate_source_count
 
         obs = replace(obs, K=estimate_source_count(obs, source_count))
 
-    trial_array = scenario_gen.algorithm_array(trial_rng)
+    trial_array = scenario_gen.algorithm_array(array_rng)
     # 运行所有算法
     estimates = {}
     errors = {}

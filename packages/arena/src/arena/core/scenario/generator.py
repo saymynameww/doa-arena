@@ -176,11 +176,13 @@ class ScenarioGenerator:
         from dataclasses import replace
 
         mask = self.config.array.element_mask.copy()
-        for item in self.impairments:
-            draw = self._get_draw(item, trial_rng, self.config.array.M)
-            known = item.impairment.known_mask(draw, item.params, self.config.array.M)
-            if known is not None:
-                mask &= known
+        # 同类插件可能跨阶段出现，随机分支计数必须与 generate 的实际执行顺序一致。
+        for stage in ("positions", "manifold", "signal", "output"):
+            for item in self.impairments_by_stage[stage]:
+                draw = self._get_draw(item, trial_rng, self.config.array.M)
+                known = item.impairment.known_mask(draw, item.params, self.config.array.M)
+                if known is not None:
+                    mask &= known
         return replace(self.config.array, element_mask=mask)
 
     def _get_draw(
